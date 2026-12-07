@@ -8,6 +8,6 @@ export default async function CountryHomePage({ params }: { params: Promise<{ co
   const country = rawCountry.toLowerCase();
   const market = getCountryMetadata(country);
   if (!market) notFound();
-  if (!market.active) return <MarketUnavailable country={country} />;
+  if (!market.active || market.code !== "in") return <MarketUnavailable country={country} />;
   return <MarketHomePage country={country} />;
 }

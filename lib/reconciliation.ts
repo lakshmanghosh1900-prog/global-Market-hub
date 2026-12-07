@@ -1,3 +1,4 @@
+import { assertMarketCurrency, attributionMarket } from "@/lib/currency";
 import { createHash, createHmac, timingSafeEqual } from "node:crypto";
 import { CommissionStatus, Prisma } from "@prisma/client";
 export type Conversion = { externalId: string; subId: string | null; saleAmount: Prisma.Decimal; commission: Prisma.Decimal; currency: string; status: CommissionStatus; eventTimestamp: Date };
@@ -29,6 +30,7 @@ export function verifyPostback(raw: string, signature: string | null, secret = p
 }
 export async function ingestConversion(db: Prisma.TransactionClient, payload: unknown) {
   const conversion = parseConversion(payload);
+  assertMarketCurrency(attributionMarket(conversion.subId ?? ""), conversion.currency);
   const key = createHash("sha256").update(JSON.stringify({ ...conversion, eventTimestamp: conversion.eventTimestamp.toISOString() })).digest("hex");
   const existingEvent = await db.postbackEvent.findUnique({ where: { idempotencyKey: key } });
   if (existingEvent) return { duplicate: true };
@@ -39,7 +41,7 @@ export async function ingestConversion(db: Prisma.TransactionClient, payload: un
     validateTransition(previous, conversion);
     if (previous.eventTimestamp.getTime() === conversion.eventTimestamp.getTime() && (previous.status !== conversion.status || !previous.saleAmount.equals(conversion.saleAmount) || !previous.commission.equals(conversion.commission) || previous.subId !== conversion.subId)) throw new Error("Conflicting event timestamp");
   }
-  const click = conversion.subId ? await db.clickEvent.findUnique({ where: { clickId: conversion.subId } }) : null;
+  const click = conversion.subId ? await db.clickEvent.findUnique({ where: { clickId: conversion.subId.replace(/^[a-z]{2}_/, "") } }) : null;
   const { externalId, ...rest } = conversion;
   const transaction = await db.merchantTransaction.upsert({ where, create: { ...rest, externalId, network: "cuelinks", clickId: click?.clickId ?? null }, update: { ...rest, clickId: click?.clickId ?? previous?.clickId ?? null } });
   const ledger = { amount: effectiveCommission(conversion.status, conversion.commission), currency: conversion.currency, status: conversion.status, paidAt: conversion.status === "paid" ? conversion.eventTimestamp : null };

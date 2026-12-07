@@ -1,0 +1,7 @@
+{
+  "stage1ReportExists": false,
+  "command": "node --import tsx --test tests/flipkart.test.ts",
+  "exitCode": 1,
+  "head": "b1876dd6e34fc92dcb062a5e860d324d5534acfa",
+  "stage2Status": "BLOCKED"
+}

@@ -18,7 +18,7 @@ export const flipkartAffiliateId = () => process.env.FLIPKART_AFFILIATE_ID;
 export const flipkartAffiliateToken = () => process.env.FLIPKART_AFFILIATE_TOKEN || process.env.FLIPKART_TOKEN;
 
 export const flipkartApiBase = () =>
-  process.env.FLIPKART_API_BASE ?? "https://affiliate-api.flipkart.net/aff/api";
+  process.env.FLIPKART_API_BASE ?? "https://affiliate-api.flipkart.net";
 
 export const cuelinksApiBase = () =>
   (process.env.CUELINKS_API_BASE ?? "https://developers.cuelinks.com/pub_api/v3").replace(/\/$/, "");

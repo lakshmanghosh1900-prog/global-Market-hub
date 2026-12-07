@@ -1,0 +1,45 @@
+✔ affiliate tracking is added without dropping existing query parameters (1.4404ms)
+✔ every Amazon decorator call enforces the production Associates tag (39.1742ms)
+✔ the /out handler requires an authoritative product identifier (3.5387ms)
+✖ feed URLs are refetched from the list endpoint on a sync run (0.6616ms)
+✔ Flipkart feed URLs are restricted before credentialed fetching (0.1788ms)
+✔ affiliate redirect tokens are signed and restricted to approved merchant hosts (0.4918ms)
+✔ shared upsert policies cover OOS retention and three-run delisting (1.1031ms)
+✔ title dedup normalizes brand-style feed titles (0.3112ms)
+✖ Flipkart product normalization injects affid and maps common taxonomy labels (0.2377ms)
+✔ empty syncs are rejected before missing-run delisting can run (0.6912ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 8
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 684.428
+
+✖ failing tests:
+
+test at tests\flipkart.test.ts:2:2753
+✖ feed URLs are refetched from the list endpoint on a sync run (0.6616ms)
+  Error: Unapproved Flipkart feed host
+      at fetchJson (C:\Users\User\global-Market-hub\lib\connectors\flipkart.ts:38:44)
+      at listFlipkartFeeds (C:\Users\User\global-Market-hub\lib\connectors\flipkart.ts:57:28)
+      at TestContext.<anonymous> (C:\Users\User\global-Market-hub\tests\flipkart.test.ts:55:23)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests\flipkart.test.ts:2:6361
+✖ Flipkart product normalization injects affid and maps common taxonomy labels (0.2377ms)
+  Error: Malformed productInfoList
+      at extractProducts (C:\Users\User\global-Market-hub\lib\connectors\flipkart.ts:157:34)
+      at TestContext.<anonymous> (C:\Users\User\global-Market-hub\tests\flipkart.test.ts:102:20)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)

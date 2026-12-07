@@ -28,7 +28,7 @@ export const isAllowedAffiliateUrl = (value: string) => {
       !url.password &&
       !url.port &&
       url.pathname !== "/" &&
-      allowedAffiliateHosts().some((host) => url.hostname.toLowerCase() === host || url.hostname.toLowerCase().endsWith(`.${host}`)) &&
+      allowedAffiliateHosts().some((host) => url.hostname.toLowerCase() === host || (host === "clnk.in" && url.hostname.toLowerCase() === "fkrt.clnk.in")) &&
       Boolean(merchantFromHost(url.hostname));
   } catch {
     return false;

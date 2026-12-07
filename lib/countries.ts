@@ -10,26 +10,18 @@ export type CountryMetadata = {
   supportedMerchants: string[];
 };
 
-const countryDefaults: Record<string, { currency: string; locale: string }> = {
-  in: { currency: "INR", locale: "en-IN" },
-};
-
-export const countryRegistry: CountryMetadata[] = countrySource.map((country) => {
-  const defaults = countryDefaults[country.code] ?? { currency: "TBD", locale: `en-${country.code.toUpperCase()}` };
-  return {
-    ...country,
-    ...defaults,
-    launchStatus: country.active ? "active" : "coming_soon",
-    supportedMerchants: country.active ? ["flipkart"] : [],
-  };
-});
+export function resolveCountries(active = process.env.ACTIVE_COUNTRIES ?? "in"): CountryMetadata[] {
+ const enabled = new Set(active.split(",").map(code => code.trim().toLowerCase()));
+ return countrySource.map(country => ({ ...country, active: enabled.has(country.code), launchStatus: enabled.has(country.code) ? "active" : "coming_soon", supportedMerchants: country.code === "in" ? ["flipkart"] : [] }));
+}
+export const countryRegistry = resolveCountries();
 
 export const defaultCountry = "in";
 
 export function getCountry(code: string) {
-  return countryRegistry.find((country) => country.code === code.toLowerCase());
+  return resolveCountries().find((country) => country.code === code.toLowerCase());
 }
 
 export function getActiveCountries() {
-  return countryRegistry.filter((country) => country.active);
+  return resolveCountries().filter((country) => country.active);
 }

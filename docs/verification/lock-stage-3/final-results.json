@@ -1,0 +1,44 @@
+[
+  {
+    "command": "npx.cmd prisma validate",
+    "exitCode": 0,
+    "seconds": 2.5,
+    "log": "final-command-0.log"
+  },
+  {
+    "command": "node --import tsx --test tests/multi-country-currency.test.ts",
+    "exitCode": 0,
+    "seconds": 1.02,
+    "log": "final-command-1.log"
+  },
+  {
+    "command": "npm.cmd run typecheck",
+    "exitCode": 0,
+    "seconds": 5.11,
+    "log": "final-command-2.log"
+  },
+  {
+    "command": "npm.cmd run lint",
+    "exitCode": 0,
+    "seconds": 4.36,
+    "log": "final-command-3.log"
+  },
+  {
+    "command": "npm.cmd test",
+    "exitCode": 0,
+    "seconds": 17.92,
+    "log": "final-command-4.log"
+  },
+  {
+    "command": "npm.cmd run build",
+    "exitCode": 0,
+    "seconds": 84.57,
+    "log": "final-command-5.log"
+  },
+  {
+    "command": "git diff --check",
+    "exitCode": 0,
+    "seconds": 0.31,
+    "log": "final-command-6.log"
+  }
+]

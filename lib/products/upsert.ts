@@ -1,3 +1,4 @@
+import { Prisma, type PrismaClient } from "@prisma/client";
 import { prisma } from "@/lib/db";
 import { isAllowedAffiliateUrl } from "@/lib/redirect";
 
@@ -60,6 +61,7 @@ export const shouldDelistMissingRuns = (missingRuns: number) => missingRuns >= D
 export async function sharedUpsert(
   products: SyncProduct[],
   { source, completeSnapshot = false }: { source: string; completeSnapshot?: boolean },
+  db: PrismaClient = prisma,
 ) {
   if (products.length === 0) {
     throw new Error("Refusing to apply an empty catalog sync");
@@ -68,12 +70,17 @@ export async function sharedUpsert(
     throw new Error("Refusing catalog sync with an invalid merchant destination");
   }
 
+  if (completeSnapshot && new Set(products.map(p => p.merchant)).size !== 1) throw new Error("Complete snapshot must contain one merchant");
+  const validMoney = (value: number) => Number.isFinite(value) && value >= 0 && value <= 99_999_999.99 && new Prisma.Decimal(value).decimalPlaces() <= 2;
+  if (products.some(p => !validMoney(p.price) || (p.mrp !== null && !validMoney(p.mrp)))) throw new Error("Invalid catalog price");
   const now = new Date();
   const seenSkus = new Set<string>();
 
-  for (const product of products) {
+  for (let offset = 0; offset < products.length; offset += 100) {
+   await db.$transaction(async tx => {
+    for (const product of products.slice(offset, offset + 100)) {
     seenSkus.add(product.sku);
-    let existing = await prisma.product.findUnique({
+    let existing = await tx.product.findUnique({
       where: {
         merchant_sku: {
           merchant: product.merchant,
@@ -83,13 +90,14 @@ export async function sharedUpsert(
     });
 
     if (!existing && product.gtin) {
-      existing = await prisma.product.findFirst({
+      existing = await tx.product.findFirst({
         where: { merchant: product.merchant, gtin: product.gtin },
       });
     }
 
+    let duplicateReview = existing?.duplicateReview ?? false;
     if (!existing) {
-      const titleCandidates = await prisma.product.findMany({
+      const titleCandidates = await tx.product.findMany({
         where: { category: product.category },
         take: 100,
       });
@@ -97,9 +105,10 @@ export async function sharedUpsert(
         (!product.brand || !candidate.brand || normalizedTitle(product.brand) === normalizedTitle(candidate.brand)) &&
         titleSimilarity(product.title, candidate.title) >= 0.9,
       ) ?? null;
-      if (titleMatch?.merchant === product.merchant) existing = titleMatch;
-      if (titleMatch && titleMatch.merchant !== product.merchant) {
-        await prisma.product.update({ where: { id: titleMatch.id }, data: { duplicateReview: true } });
+
+      if (titleMatch) {
+        duplicateReview = true;
+        await tx.product.update({ where: { id: titleMatch.id }, data: { duplicateReview: true } });
       }
     }
     if (existing) seenSkus.add(existing.sku);
@@ -117,24 +126,31 @@ export async function sharedUpsert(
         isFixture: product.isFixture ?? false,
         oosSince,
         isDelisted,
-        duplicateReview: existing?.duplicateReview ?? false,
+        duplicateReview,
         missingRuns: 0,
         lastSync: now,
       };
 
-    if (existing) {
-      await prisma.product.update({ where: { id: existing.id }, data });
-    } else {
-      await prisma.product.create({ data });
+    const saved = existing
+      ? await tx.product.update({ where: { id: existing.id }, data })
+      : await tx.product.create({ data });
+    if (!existing || !new Prisma.Decimal(existing.price).equals(product.price)
+      || (existing.mrp === null) !== (product.mrp === null)
+      || (existing.mrp !== null && product.mrp !== null && !new Prisma.Decimal(existing.mrp).equals(product.mrp))
+      || existing.inStock !== product.inStock) {
+      await tx.priceHistory.create({ data: { productId: saved.id, price: new Prisma.Decimal(product.price), mrp: product.mrp === null ? null : new Prisma.Decimal(product.mrp), inStock: product.inStock, currency: "INR", recordedAt: now } });
     }
+    }
+   }, { isolationLevel: Prisma.TransactionIsolationLevel.Serializable });
   }
 
   // Missing records are evidence only when the caller proves a complete snapshot.
   if (!completeSnapshot) return { upserted: products.length, missingChecked: 0 };
 
-  const existingProducts = await prisma.product.findMany({
+  return db.$transaction(async tx => {
+  const existingProducts = await tx.product.findMany({
     where: { merchant: products[0]?.merchant ?? "Flipkart", source },
-    select: { id: true, sku: true, missingRuns: true, oosSince: true },
+    select: { id: true, sku: true, missingRuns: true, oosSince: true, price: true, mrp: true, inStock: true },
   });
 
   for (const product of existingProducts) {
@@ -142,9 +158,10 @@ export async function sharedUpsert(
       continue;
     }
 
+    if (product.inStock) await tx.priceHistory.create({ data: { productId: product.id, price: product.price, mrp: product.mrp, inStock: false, currency: "INR", recordedAt: now } });
     const missingRuns = product.missingRuns + 1;
     const oosSince = product.oosSince ?? now;
-    await prisma.product.update({
+    await tx.product.update({
       where: { id: product.id },
       data: {
         missingRuns,
@@ -159,4 +176,5 @@ export async function sharedUpsert(
     upserted: products.length,
     missingChecked: existingProducts.filter((product) => !seenSkus.has(product.sku)).length,
   };
+  }, { isolationLevel: Prisma.TransactionIsolationLevel.Serializable });
 }

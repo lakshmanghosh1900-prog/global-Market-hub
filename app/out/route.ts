@@ -1,3 +1,7 @@
+import { rateLimit } from "@/lib/rate-limit";
+import { offerIsFresh } from "@/lib/offer-availability";
+import { getCountry } from "@/lib/countries";
+import { canQueryIndiaInventory } from "@/lib/currency";
 import { getCommerceIdentity, setGuestCookie } from "@/lib/commerce-auth";
 import { clickData } from "@/lib/attribution";
 import { convertCuelinksLink } from "@/lib/connectors/cuelinks";
@@ -7,7 +11,16 @@ import { hasRedirectSecret, isAllowedAffiliateUrl, isValidSignature, trackedMerc
 import { isCuelinksTrackingUrl } from "@/lib/connectors/cuelinks";
 import { prisma } from "@/lib/db";
 
-export async function GET(request: Request) {
+export const GET = createOutboundHandler();
+export function createOutboundHandler(deps = { db: prisma, identity: getCommerceIdentity, convert: convertCuelinksLink, cookie: setGuestCookie }) {
+return async function outbound(request: Request) {
+  const limited = rateLimit(request);
+  if (limited) return limited;
+  if (/bot|crawler|spider|headless/i.test(request.headers.get("user-agent") ?? "")) return Response.json({ error: "Automated clicks blocked" }, { status: 403 });
+  const country = new URL(request.url).searchParams.get("country") ?? "in";
+  if (!getCountry(country)) return Response.json({ error: "Unknown market" }, { status: 404 });
+  if (!getCountry(country)?.active || !canQueryIndiaInventory(country)) return Response.json({ error: "No verified local inventory" }, { status: 409 });
+
   const requestUrl = new URL(request.url);
   const target = requestUrl.searchParams.get("url");
   const timestamp = Number(requestUrl.searchParams.get("ts"));
@@ -18,6 +31,7 @@ export async function GET(request: Request) {
     return NextResponse.json({ error: "Missing redirect token" }, { status: 401 });
   }
 
+  if (!/^[A-Za-z0-9_-]{1,128}$/.test(productId)) return Response.json({ error: "Invalid product identifier" }, { status: 400 });
   if (!hasRedirectSecret()) {
     return NextResponse.json({ error: "Secure seller redirects are not configured" }, { status: 503 });
   }
@@ -38,9 +52,9 @@ export async function GET(request: Request) {
 
   let product;
   try {
-    product = await prisma.product.findFirst({
+    product = await deps.db.product.findFirst({
       where: { id: productId, isDelisted: false, inStock: true },
-      select: { id: true, affiliateUrl: true, merchant: true, isFixture: true, affiliateCampaignId: true, affiliateNetwork: true },
+      select: { id: true, affiliateUrl: true, merchant: true, isFixture: true, affiliateCampaignId: true, affiliateNetwork: true, lastSync: true },
     });
   } catch {
     return NextResponse.json({ error: "Seller offers are temporarily unavailable" }, { status: 503 });
@@ -48,18 +62,25 @@ export async function GET(request: Request) {
   const destinationMatches = product?.affiliateNetwork === "cuelinks"
     ? isCuelinksTrackingUrl(target)
     : product?.affiliateUrl === target;
-  if (!product || product.isFixture || product.merchant !== merchant || !destinationMatches) {
+  if (!product || !offerIsFresh(product.lastSync) || product.isFixture || product.merchant !== merchant || !destinationMatches) {
     return NextResponse.json({ error: "Seller destination does not match the live product offer" }, { status: 403 });
   }
 
   try {
-    const identity = await getCommerceIdentity();
+    const identity = await deps.identity();
     const data = clickData({ sessionId: identity.sessionId, merchant, targetHost: targetUrl.hostname, productId: product.id, campaignId: product.affiliateCampaignId?.toString() });
-    const destination = product.affiliateNetwork === "cuelinks" ? (await convertCuelinksLink({ url: product.affiliateUrl, subid: data.subId })).tracking_url : trackedMerchantUrl(target);
+    const destination = product.affiliateNetwork === "cuelinks" ? (await deps.convert({ url: product.affiliateUrl, subid: data.subId })).tracking_url : trackedMerchantUrl(target);
     if (product.affiliateNetwork === "cuelinks" && !isCuelinksTrackingUrl(destination)) throw new Error("Invalid attribution destination");
-    await prisma.clickEvent.create({ data });
-    const response = NextResponse.redirect(destination, 307);
-    if (identity.needsCookie) setGuestCookie(response, identity.sessionId);
+    const attributed = new URL(destination);
+    if (!isAllowedAffiliateUrl(destination)) throw new Error("Invalid destination");
+    if (merchant === "Flipkart") attributed.searchParams.set("affExtParam1", data.clickId);
+    if (merchant === "Amazon-curated") attributed.searchParams.set("ascsubtag", data.clickId);
+    attributed.searchParams.set("utm_source", "global-market-hub");
+    attributed.searchParams.set("utm_medium", "affiliate");
+    await Promise.race([deps.db.clickEvent.create({ data }), new Promise((_, reject) => { const timer = setTimeout(() => reject(new Error("Attribution timeout")), 2000); timer.unref(); })]);
+    const response = NextResponse.redirect(attributed, 307);
+    if (identity.needsCookie) deps.cookie(response, identity.sessionId);
     return response;
   } catch { return NextResponse.json({ error: "Attribution temporarily unavailable" }, { status: 503 }); }
+}
 }

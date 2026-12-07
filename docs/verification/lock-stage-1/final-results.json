@@ -1,0 +1,32 @@
+[
+  {
+    "command": "node --import tsx --test tests/flipkart.test.ts",
+    "exitCode": 0,
+    "seconds": 1.07,
+    "log": "final-command-0.log"
+  },
+  {
+    "command": "npm.cmd run typecheck",
+    "exitCode": 0,
+    "seconds": 4.34,
+    "log": "final-command-1.log"
+  },
+  {
+    "command": "npm.cmd run lint",
+    "exitCode": 0,
+    "seconds": 4.2,
+    "log": "final-command-2.log"
+  },
+  {
+    "command": "npm.cmd test",
+    "exitCode": 0,
+    "seconds": 5.57,
+    "log": "final-command-3.log"
+  },
+  {
+    "command": "git diff --check",
+    "exitCode": 0,
+    "seconds": 0.14,
+    "log": "final-command-4.log"
+  }
+]

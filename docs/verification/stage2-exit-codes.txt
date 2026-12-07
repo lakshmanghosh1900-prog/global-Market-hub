@@ -1,0 +1,7 @@
+prisma-validate: 0
+prisma-generate: 0
+targeted-tests: 0
+typecheck: 0
+lint: 0
+tests: 0
+diff-check: 0

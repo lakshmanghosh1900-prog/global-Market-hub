@@ -1,40 +1,268 @@
 [
-  { "code": "in", "name": "India", "active": true },
-  { "code": "ae", "name": "United Arab Emirates", "active": false },
-  { "code": "us", "name": "United States", "active": false },
-  { "code": "gb", "name": "United Kingdom", "active": false },
-  { "code": "au", "name": "Australia", "active": false },
-  { "code": "ca", "name": "Canada", "active": false },
-  { "code": "sg", "name": "Singapore", "active": false },
-  { "code": "sa", "name": "Saudi Arabia", "active": false },
-  { "code": "qa", "name": "Qatar", "active": false },
-  { "code": "kw", "name": "Kuwait", "active": false },
-  { "code": "bh", "name": "Bahrain", "active": false },
-  { "code": "om", "name": "Oman", "active": false },
-  { "code": "nz", "name": "New Zealand", "active": false },
-  { "code": "my", "name": "Malaysia", "active": false },
-  { "code": "id", "name": "Indonesia", "active": false },
-  { "code": "th", "name": "Thailand", "active": false },
-  { "code": "ph", "name": "Philippines", "active": false },
-  { "code": "vn", "name": "Vietnam", "active": false },
-  { "code": "jp", "name": "Japan", "active": false },
-  { "code": "kr", "name": "South Korea", "active": false },
-  { "code": "de", "name": "Germany", "active": false },
-  { "code": "fr", "name": "France", "active": false },
-  { "code": "it", "name": "Italy", "active": false },
-  { "code": "es", "name": "Spain", "active": false },
-  { "code": "nl", "name": "Netherlands", "active": false },
-  { "code": "se", "name": "Sweden", "active": false },
-  { "code": "no", "name": "Norway", "active": false },
-  { "code": "dk", "name": "Denmark", "active": false },
-  { "code": "ch", "name": "Switzerland", "active": false },
-  { "code": "za", "name": "South Africa", "active": false },
-  { "code": "ng", "name": "Nigeria", "active": false },
-  { "code": "ke", "name": "Kenya", "active": false },
-  { "code": "br", "name": "Brazil", "active": false },
-  { "code": "mx", "name": "Mexico", "active": false },
-  { "code": "tr", "name": "Türkiye", "active": false },
-  { "code": "il", "name": "Israel", "active": false },
-  { "code": "pl", "name": "Poland", "active": false },
-  { "code": "pt", "name": "Portugal", "active": false }
+  {
+    "code": "in",
+    "name": "India",
+    "active": true,
+    "currency": "INR",
+    "locale": "en-IN"
+  },
+  {
+    "code": "ae",
+    "name": "United Arab Emirates",
+    "active": false,
+    "currency": "AED",
+    "locale": "en-AE"
+  },
+  {
+    "code": "us",
+    "name": "United States",
+    "active": false,
+    "currency": "USD",
+    "locale": "en-US"
+  },
+  {
+    "code": "gb",
+    "name": "United Kingdom",
+    "active": false,
+    "currency": "GBP",
+    "locale": "en-GB"
+  },
+  {
+    "code": "au",
+    "name": "Australia",
+    "active": false,
+    "currency": "AUD",
+    "locale": "en-AU"
+  },
+  {
+    "code": "ca",
+    "name": "Canada",
+    "active": false,
+    "currency": "CAD",
+    "locale": "en-CA"
+  },
+  {
+    "code": "sg",
+    "name": "Singapore",
+    "active": false,
+    "currency": "SGD",
+    "locale": "en-SG"
+  },
+  {
+    "code": "sa",
+    "name": "Saudi Arabia",
+    "active": false,
+    "currency": "SAR",
+    "locale": "en-SA"
+  },
+  {
+    "code": "qa",
+    "name": "Qatar",
+    "active": false,
+    "currency": "QAR",
+    "locale": "en-QA"
+  },
+  {
+    "code": "kw",
+    "name": "Kuwait",
+    "active": false,
+    "currency": "KWD",
+    "locale": "en-KW"
+  },
+  {
+    "code": "bh",
+    "name": "Bahrain",
+    "active": false,
+    "currency": "BHD",
+    "locale": "en-BH"
+  },
+  {
+    "code": "om",
+    "name": "Oman",
+    "active": false,
+    "currency": "OMR",
+    "locale": "en-OM"
+  },
+  {
+    "code": "nz",
+    "name": "New Zealand",
+    "active": false,
+    "currency": "NZD",
+    "locale": "en-NZ"
+  },
+  {
+    "code": "my",
+    "name": "Malaysia",
+    "active": false,
+    "currency": "MYR",
+    "locale": "en-MY"
+  },
+  {
+    "code": "id",
+    "name": "Indonesia",
+    "active": false,
+    "currency": "IDR",
+    "locale": "en-ID"
+  },
+  {
+    "code": "th",
+    "name": "Thailand",
+    "active": false,
+    "currency": "THB",
+    "locale": "en-TH"
+  },
+  {
+    "code": "ph",
+    "name": "Philippines",
+    "active": false,
+    "currency": "PHP",
+    "locale": "en-PH"
+  },
+  {
+    "code": "vn",
+    "name": "Vietnam",
+    "active": false,
+    "currency": "VND",
+    "locale": "en-VN"
+  },
+  {
+    "code": "jp",
+    "name": "Japan",
+    "active": false,
+    "currency": "JPY",
+    "locale": "en-JP"
+  },
+  {
+    "code": "kr",
+    "name": "South Korea",
+    "active": false,
+    "currency": "KRW",
+    "locale": "en-KR"
+  },
+  {
+    "code": "de",
+    "name": "Germany",
+    "active": false,
+    "currency": "EUR",
+    "locale": "en-DE"
+  },
+  {
+    "code": "fr",
+    "name": "France",
+    "active": false,
+    "currency": "EUR",
+    "locale": "en-FR"
+  },
+  {
+    "code": "it",
+    "name": "Italy",
+    "active": false,
+    "currency": "EUR",
+    "locale": "en-IT"
+  },
+  {
+    "code": "es",
+    "name": "Spain",
+    "active": false,
+    "currency": "EUR",
+    "locale": "en-ES"
+  },
+  {
+    "code": "nl",
+    "name": "Netherlands",
+    "active": false,
+    "currency": "EUR",
+    "locale": "en-NL"
+  },
+  {
+    "code": "se",
+    "name": "Sweden",
+    "active": false,
+    "currency": "SEK",
+    "locale": "en-SE"
+  },
+  {
+    "code": "no",
+    "name": "Norway",
+    "active": false,
+    "currency": "NOK",
+    "locale": "en-NO"
+  },
+  {
+    "code": "dk",
+    "name": "Denmark",
+    "active": false,
+    "currency": "DKK",
+    "locale": "en-DK"
+  },
+  {
+    "code": "ch",
+    "name": "Switzerland",
+    "active": false,
+    "currency": "CHF",
+    "locale": "en-CH"
+  },
+  {
+    "code": "za",
+    "name": "South Africa",
+    "active": false,
+    "currency": "ZAR",
+    "locale": "en-ZA"
+  },
+  {
+    "code": "ng",
+    "name": "Nigeria",
+    "active": false,
+    "currency": "NGN",
+    "locale": "en-NG"
+  },
+  {
+    "code": "ke",
+    "name": "Kenya",
+    "active": false,
+    "currency": "KES",
+    "locale": "en-KE"
+  },
+  {
+    "code": "br",
+    "name": "Brazil",
+    "active": false,
+    "currency": "BRL",
+    "locale": "en-BR"
+  },
+  {
+    "code": "mx",
+    "name": "Mexico",
+    "active": false,
+    "currency": "MXN",
+    "locale": "en-MX"
+  },
+  {
+    "code": "tr",
+    "name": "T\u00c3\u00bcrkiye",
+    "active": false,
+    "currency": "TRY",
+    "locale": "en-TR"
+  },
+  {
+    "code": "il",
+    "name": "Israel",
+    "active": false,
+    "currency": "ILS",
+    "locale": "en-IL"
+  },
+  {
+    "code": "pl",
+    "name": "Poland",
+    "active": false,
+    "currency": "PLN",
+    "locale": "en-PL"
+  },
+  {
+    "code": "pt",
+    "name": "Portugal",
+    "active": false,
+    "currency": "EUR",
+    "locale": "en-PT"
+  }
 ]
