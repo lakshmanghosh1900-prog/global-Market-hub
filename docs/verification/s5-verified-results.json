@@ -1,0 +1,50 @@
+{
+  "directory": "C:\\Users\\User\\AppData\\Local\\Temp\\gmh-local-audit-1klhm514",
+  "results": [
+    {
+      "command": "npx.cmd prisma validate",
+      "exitCode": 0,
+      "log": "s5-verified-1.txt"
+    },
+    {
+      "command": "node --import tsx --test tests/health-infra.test.ts",
+      "exitCode": 0,
+      "log": "s5-verified-2.txt"
+    },
+    {
+      "command": "npm.cmd run typecheck",
+      "exitCode": 0,
+      "log": "s5-verified-3.txt"
+    },
+    {
+      "command": "npm.cmd run lint",
+      "exitCode": 0,
+      "log": "s5-verified-4.txt"
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0,
+      "log": "s5-verified-5.txt"
+    },
+    {
+      "command": "npm.cmd run build",
+      "exitCode": 0,
+      "log": "s5-verified-6.txt"
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0,
+      "log": "s5-verified-7.txt"
+    },
+    {
+      "command": "node scripts/check-secrets.mjs",
+      "exitCode": 0,
+      "log": "s5-verified-8.txt"
+    },
+    {
+      "command": "npm.cmd audit --omit=dev --json --fetch-retries=0 --fetch-timeout=15000",
+      "exitCode": 1,
+      "log": "s5-verified-9.txt"
+    }
+  ]
+}

@@ -28,7 +28,7 @@ const brackets = [
 ] as const;
 
 const merchantModes = [
-  ["Flipkart", "Live catalog connector", "Available when the verified feed is configured."],
+  ["Flipkart", "Catalog access pending verification", "Available when the verified feed is configured."],
   ["Amazon", "Curated listings", "Shown only through validated curated records."],
   ["Cuelinks", "Deals and links", "Campaign and deal discovery, not an assumed product feed."],
 ] as const;
@@ -46,9 +46,9 @@ export async function MarketHomePage({ country = "in", global = false }: { count
           <div className="shell home-hero-grid">
             <div className="home-hero-copy">
               <p className="eyebrow">{global ? "38 markets mapped · one honest catalog" : isIndia ? "India marketplace · globally minded" : "Global marketplace discovery"}</p>
-              <h1>Shop with more context, wherever you are.</h1>
+              <h1>Affiliate deals and curated discovery.</h1><AffiliateDisclosure /><Link href={`/${country}/deals`}>Browse merchant deals and coupons</Link>
               <p className="home-lede">
-                Discover products, compare what is actually available, and follow a clear path to the merchant that sells them. Global Market Hub helps you browse first and buy on the right partner site.
+                Discover affiliate deals and curated listings. Offers are separate from product inventory; confirm availability, expiry and final terms on the merchant site.
               </p>
               <form className="home-search" action={`/${country}/search`}>
                 <label className="sr-only" htmlFor={`home-search-${country}`}>Search products</label>

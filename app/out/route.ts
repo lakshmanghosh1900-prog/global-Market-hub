@@ -1,3 +1,6 @@
+import { getCommerceIdentity, setGuestCookie } from "@/lib/commerce-auth";
+import { clickData } from "@/lib/attribution";
+import { convertCuelinksLink } from "@/lib/connectors/cuelinks";
 import { NextResponse } from "next/server";
 import { merchantFromHost } from "@/lib/affiliate";
 import { hasRedirectSecret, isAllowedAffiliateUrl, isValidSignature, trackedMerchantUrl } from "@/lib/redirect";
@@ -37,7 +40,7 @@ export async function GET(request: Request) {
   try {
     product = await prisma.product.findFirst({
       where: { id: productId, isDelisted: false, inStock: true },
-      select: { id: true, affiliateUrl: true, merchant: true, isFixture: true, affiliateNetwork: true },
+      select: { id: true, affiliateUrl: true, merchant: true, isFixture: true, affiliateCampaignId: true, affiliateNetwork: true },
     });
   } catch {
     return NextResponse.json({ error: "Seller offers are temporarily unavailable" }, { status: 503 });
@@ -49,9 +52,14 @@ export async function GET(request: Request) {
     return NextResponse.json({ error: "Seller destination does not match the live product offer" }, { status: 403 });
   }
 
-  void prisma.clickEvent.create({
-    data: { merchant, targetHost: targetUrl.hostname, productId: product.id },
-  }).catch(() => undefined);
-
-  return NextResponse.redirect(trackedMerchantUrl(target), 307);
+  try {
+    const identity = await getCommerceIdentity();
+    const data = clickData({ sessionId: identity.sessionId, merchant, targetHost: targetUrl.hostname, productId: product.id, campaignId: product.affiliateCampaignId?.toString() });
+    const destination = product.affiliateNetwork === "cuelinks" ? (await convertCuelinksLink({ url: product.affiliateUrl, subid: data.subId })).tracking_url : trackedMerchantUrl(target);
+    if (product.affiliateNetwork === "cuelinks" && !isCuelinksTrackingUrl(destination)) throw new Error("Invalid attribution destination");
+    await prisma.clickEvent.create({ data });
+    const response = NextResponse.redirect(destination, 307);
+    if (identity.needsCookie) setGuestCookie(response, identity.sessionId);
+    return response;
+  } catch { return NextResponse.json({ error: "Attribution temporarily unavailable" }, { status: 503 }); }
 }

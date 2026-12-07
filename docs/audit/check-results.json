@@ -1,0 +1,35 @@
+{
+  "isolationDirectory": "C:\\Users\\User\\AppData\\Local\\Temp\\gmh-local-audit-1klhm514",
+  "results": [
+    {
+      "command": "node --import tsx --test tests/session-security.test.ts",
+      "exitCode": 0,
+      "log": "docs\\audit\\check-1.log.txt"
+    },
+    {
+      "command": "npm.cmd run typecheck -- --incremental false",
+      "exitCode": 0,
+      "log": "docs\\audit\\check-2.log.txt"
+    },
+    {
+      "command": "npm.cmd run lint -- --no-cache",
+      "exitCode": 0,
+      "log": "docs\\audit\\check-3.log.txt"
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0,
+      "log": "docs\\audit\\check-4.log.txt"
+    },
+    {
+      "command": "npm.cmd exec -- prisma validate",
+      "exitCode": 0,
+      "log": "docs\\audit\\check-5.log.txt"
+    },
+    {
+      "command": "npm.cmd run build",
+      "exitCode": 0,
+      "log": "docs\\audit\\check-6.log.txt"
+    }
+  ]
+}

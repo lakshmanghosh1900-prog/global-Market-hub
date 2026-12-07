@@ -1,0 +1,47 @@
+## main...origin/main
+ M app/[country]/deals/page.tsx
+ M app/[country]/privacy/page.tsx
+ M app/admin/clicks/route.ts
+ M app/admin/curated-upload/route.ts
+ M app/api/alerts/subscribe/route.ts
+ M app/api/chat/route.ts
+ M app/api/price-alerts/route.ts
+ M app/api/v1/deals/redirect/route.ts
+ M app/api/v1/redirect/token/route.ts
+ M app/layout.tsx
+ M app/out/route.ts
+ M components/affiliate-disclosure.tsx
+ M components/chat-widget.tsx
+ M components/legal-page.tsx
+ M components/market-home.tsx
+ M components/product-detail.tsx
+ M components/site-footer.tsx
+ M lib/admin.ts
+ M lib/commerce-auth.ts
+ M lib/connectors/cuelinks.ts
+ M lib/products.ts
+ M lib/products/upsert.ts
+ M lib/seo.ts
+ M next.config.mjs
+ M prisma/schema.prisma
+ M vercel.json
+?? app/admin/logout/
+?? app/admin/revenue/
+?? app/api/cron/reconcile/
+?? app/api/webhooks/
+?? components/consent-banner.tsx
+?? docs/audit/
+?? docs/remediation/
+?? docs/verification/
+?? lib/attribution.ts
+?? lib/guest-session.ts
+?? lib/legal-readiness.ts
+?? lib/rate-limit.ts
+?? lib/reconciliation.ts
+?? lib/storage-consent.ts
+?? prisma/migrations/20261207000008_attribution_reconciliation/
+?? tests/admin-origin.test.ts
+?? tests/attribution-reconciliation.test.ts
+?? tests/frontend-legal-safety.test.ts
+?? tests/rate-limit.test.ts
+?? tests/session-security.test.ts

@@ -1,0 +1,808 @@
+{
+  "baseline": "bafb85faa5cad1041725b17c30eec2ebcfefa271",
+  "scope": "Complete non-ignored working-tree changes relative to HEAD, including pre-existing stages; generated/ignored fingerprints are separate",
+  "modified": 33,
+  "new": 127,
+  "files": [
+    {
+      "status": "MODIFIED",
+      "path": ".dockerignore",
+      "stage5Touched": true
+    },
+    {
+      "status": "MODIFIED",
+      "path": ".eslintrc.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": ".github/workflows/ci.yml",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": ".github/workflows/pr-quality.yml",
+      "stage5Touched": true
+    },
+    {
+      "status": "MODIFIED",
+      "path": ".nvmrc",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "Dockerfile",
+      "stage5Touched": true
+    },
+    {
+      "status": "MODIFIED",
+      "path": "app/[country]/deals/page.tsx",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "app/[country]/privacy/page.tsx",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "app/admin/clicks/route.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "app/admin/curated-upload/route.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "app/admin/logout/route.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "app/admin/revenue/route.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "app/api/alerts/subscribe/route.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "app/api/chat/route.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "app/api/cron/reconcile/route.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "app/api/health/route.ts",
+      "stage5Touched": true
+    },
+    {
+      "status": "MODIFIED",
+      "path": "app/api/price-alerts/route.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "app/api/v1/deals/redirect/route.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "app/api/v1/redirect/token/route.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "app/api/webhooks/cuelinks/route.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "app/layout.tsx",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "app/out/route.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "components/affiliate-disclosure.tsx",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "components/chat-widget.tsx",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "components/consent-banner.tsx",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "components/legal-page.tsx",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "components/market-home.tsx",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "components/product-detail.tsx",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "components/site-footer.tsx",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/BASELINE_INVENTORY.md",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/DEPENDENCY_RISK_AUDIT.md",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/FINAL_LOCAL_AUDIT.md",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/LOCAL_CHANGE_LEDGER.md",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/MODEL_ASSESSMENT.md",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/STAGE_6_LAUNCH_READINESS_REPORT.md",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/check-1.log.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/check-2.log.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/check-3.log.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/check-4.log.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/check-5.log.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/check-6.log.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/check-results.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/final-check-0.log.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/final-check-1.log.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/final-check-2.log.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/final-check-3.log.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/final-check-results.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/ignored-baseline.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/audit/ignored-preservation-result.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/operations/RELEASE_AND_RECOVERY_RUNBOOK.md",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/operations/RUNBOOK.md",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/remediation/PHASE_B_36_REMEDIATION_RECORDS.md",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/remediation/STAGE_1_VERIFICATION.md",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/remediation/STAGE_3_VERIFICATION.md",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/remediation/STAGE_4_VERIFICATION.md",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/remediation/STAGE_6_VERIFICATION.md",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/remediation/WORKSTREAMS.md",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/remediation/phase-b-remediation-register.json",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/remediation/register.schema.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/FINAL_VERIFICATION_REPORT.md",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/STAGE_5_FILE_INVENTORY.md",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s3-before.prisma",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-entry-git-status.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-entry-ignored.json",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-final-1.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-final-2.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-final-3.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-final-4.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-final-5.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-final-6.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-final-7.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-final-8.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-final-git-status.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-final-results.json",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-gate-1.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-gate-2.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-gate-3.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-gate-4.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-gate-5.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-gate-6.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-gate-7.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-gate-8.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-gate-9.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-ignored-preservation.json",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-post-document-diff-check.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-register-integrity.json",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-results.json",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-runtime-results.json",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-runtime-server.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-verified-1.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-verified-2.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-verified-3.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-verified-4.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-verified-5.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-verified-6.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-verified-7.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-verified-8.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-verified-9.txt",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/s5-verified-results.json",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-1.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-2.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-3.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-4.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-5.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-6.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-git-status.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-ignored-preservation.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-repeat-1.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-repeat-2.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-repeat-3.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-repeat-4.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-repeat-5.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-repeat-6.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-repeat-baseline.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-repeat-preservation.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-repeat-results.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-rerun-1.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-rerun-2.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-rerun-3.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-rerun-4.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-rerun-5.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-rerun-6.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-rerun-7.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-rerun-results.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-4-results.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage-5-file-inventory.json",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage6/attempt2-results.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage6/final-results.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage6/git-entry-context.txt",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage6/ignored-entry.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage6/ignored-preservation.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage6/results.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "docs/verification/stage6/run_checks.py",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "lib/admin.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "lib/attribution.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "lib/commerce-auth.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "lib/connectors/cuelinks.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "lib/guest-session.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "lib/legal-readiness.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "lib/operational-logging.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "lib/products.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "lib/products/upsert.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "lib/rate-limit.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "lib/reconciliation.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "lib/seo.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "lib/storage-consent.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "next.config.mjs",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "package-lock.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "package.json",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "prisma/migrations/20261207000008_attribution_reconciliation/migration.sql",
+      "stage5Touched": false
+    },
+    {
+      "status": "MODIFIED",
+      "path": "prisma/schema.prisma",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "scripts/check-secrets.mjs",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "tests/admin-origin.test.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "tests/attribution-reconciliation.test.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "tests/frontend-legal-safety.test.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "tests/health-infra.test.ts",
+      "stage5Touched": true
+    },
+    {
+      "status": "NEW",
+      "path": "tests/rate-limit.test.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "tests/session-security.test.ts",
+      "stage5Touched": false
+    },
+    {
+      "status": "NEW",
+      "path": "tests/stage5-ops-health.test.ts",
+      "stage5Touched": true
+    },
+    {
+      "status": "MODIFIED",
+      "path": "vercel.json",
+      "stage5Touched": false
+    }
+  ]
+}

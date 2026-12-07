@@ -1,0 +1,22 @@
+
+> global-market-hub@0.1.0 build
+> next build
+
+   ▲ Next.js 15.5.28
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 5.3s
+   Linting and checking validity of types ...
+Failed to compile.
+
+./app/admin/revenue/route.ts:12:28
+Type error: Property 'merchantTransaction' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+
+[0m [90m 10 |[39m   [36mconst[39m result [33m=[39m [36mawait[39m prisma[33m.[39m$transaction([36masync[39m tx [33m=>[39m {
+ [90m 11 |[39m    [36mconst[39m clicks [33m=[39m [36mawait[39m tx[33m.[39mclickEvent[33m.[39mcount()[33m;[39m
+[31m[1m>[22m[39m[90m 12 |[39m    [36mconst[39m orders [33m=[39m [36mawait[39m tx[33m.[39mmerchantTransaction[33m.[39mcount()[33m;[39m
+ [90m    |[39m                            [31m[1m^[22m[39m
+ [90m 13 |[39m    [36mconst[39m attributedOrders [33m=[39m [36mawait[39m tx[33m.[39mmerchantTransaction[33m.[39mcount({ where[33m:[39m { clickId[33m:[39m { not[33m:[39m [36mnull[39m } } })[33m;[39m
+ [90m 14 |[39m    [36mconst[39m groups [33m=[39m [36mawait[39m tx[33m.[39mcommission[33m.[39mgroupBy({ by[33m:[39m [[32m"currency"[39m[33m,[39m [32m"status"[39m][33m,[39m _sum[33m:[39m { amount[33m:[39m [36mtrue[39m }[33m,[39m _count[33m:[39m [36mtrue[39m })[33m;[39m
+ [90m 15 |[39m    [36mconst[39m rows [33m=[39m [36mawait[39m tx[33m.[39mmerchantTransaction[33m.[39mfindMany({ include[33m:[39m { ledger[33m:[39m [36mtrue[39m } })[33m;[39m[0m
+Next.js build worker exited with code: 1 and signal: null

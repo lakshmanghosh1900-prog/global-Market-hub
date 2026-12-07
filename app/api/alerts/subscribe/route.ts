@@ -1,3 +1,4 @@
+import { rateLimit } from "@/lib/rate-limit";
 import { randomBytes } from "node:crypto";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
@@ -52,5 +53,7 @@ async function postSubscribe(request: Request, store: AlertSubscriptionStore = p
 }
 
 export async function POST(request: Request) {
+  const limited = rateLimit(request);
+  if (limited) return limited;
   return postSubscribe(request, prisma);
 }

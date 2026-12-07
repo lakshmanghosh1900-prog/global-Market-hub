@@ -124,7 +124,10 @@ model ClickEvent {
   id        String   @id @default(cuid())
   productId String?
   merchant  String
-  sessionId String?
+  sessionId String
+  clickId String @unique @default(uuid())
+  subId String?
+  campaignId String?
   targetHost String
   createdAt DateTime @default(now())
   product   Product? @relation(fields: [productId], references: [id], onDelete: SetNull)
@@ -238,4 +241,49 @@ model CuelinksOffer {
   @@index([campaignId, isActive])
   @@index([status, endDate])
   @@index([lastSync])
+}
+
+enum CommissionStatus {
+ pending
+ validated
+ payable
+ invoice_raised
+ paid
+ rejected
+ reversed
+}
+model MerchantTransaction {
+ id String @id @default(cuid())
+ network String
+ externalId String
+ clickId String?
+ subId String?
+ saleAmount Decimal @db.Decimal(12, 2)
+ commission Decimal @db.Decimal(12, 2)
+ currency String
+ status CommissionStatus
+ eventTimestamp DateTime
+ updatedAt DateTime @updatedAt
+ ledger Commission?
+ @@unique([network, externalId])
+ @@index([clickId])
+}
+model Commission {
+ id String @id @default(cuid())
+ transactionId String @unique
+ transaction MerchantTransaction @relation(fields: [transactionId], references: [id])
+ amount Decimal @db.Decimal(12, 2)
+ currency String
+ status CommissionStatus
+ paidAt DateTime?
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+}
+model PostbackEvent {
+ id String @id @default(cuid())
+ network String
+ idempotencyKey String @unique
+ payload Json
+ processed Boolean @default(false)
+ receivedAt DateTime @default(now())
 }

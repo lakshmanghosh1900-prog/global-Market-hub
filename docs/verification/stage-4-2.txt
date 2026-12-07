@@ -1,0 +1,24 @@
+
+> global-market-hub@0.1.0 typecheck
+> tsc --noEmit
+
+app/admin/revenue/route.ts(12,28): error TS2339: Property 'merchantTransaction' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+app/admin/revenue/route.ts(13,38): error TS2339: Property 'merchantTransaction' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+app/admin/revenue/route.ts(14,28): error TS2339: Property 'commission' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+app/admin/revenue/route.ts(15,26): error TS2339: Property 'merchantTransaction' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+app/admin/revenue/route.ts(16,34): error TS7006: Parameter 'row' implicitly has an 'any' type.
+app/admin/revenue/route.ts(16,212): error TS7006: Parameter 'row' implicitly has an 'any' type.
+app/admin/revenue/route.ts(17,71): error TS7006: Parameter 'row' implicitly has an 'any' type.
+lib/reconciliation.ts(2,10): error TS2305: Module '"@prisma/client"' has no exported member 'CommissionStatus'.
+lib/reconciliation.ts(33,34): error TS2339: Property 'postbackEvent' does not exist on type 'TransactionClient'.
+lib/reconciliation.ts(35,12): error TS2339: Property 'postbackEvent' does not exist on type 'TransactionClient'.
+lib/reconciliation.ts(37,29): error TS2339: Property 'merchantTransaction' does not exist on type 'TransactionClient'.
+lib/reconciliation.ts(42,78): error TS2353: Object literal may only specify known properties, and 'clickId' does not exist in type 'ClickEventWhereUniqueInput'.
+lib/reconciliation.ts(44,32): error TS2339: Property 'merchantTransaction' does not exist on type 'TransactionClient'.
+lib/reconciliation.ts(44,136): error TS2339: Property 'clickId' does not exist on type '{ id: string; productId: string | null; merchant: string; createdAt: Date; sessionId: string | null; targetHost: string; }'.
+lib/reconciliation.ts(44,190): error TS2339: Property 'clickId' does not exist on type '{ id: string; productId: string | null; merchant: string; createdAt: Date; sessionId: string | null; targetHost: string; }'.
+lib/reconciliation.ts(46,12): error TS2339: Property 'commission' does not exist on type 'TransactionClient'.
+lib/reconciliation.ts(47,12): error TS2339: Property 'postbackEvent' does not exist on type 'TransactionClient'.
+tests/frontend-legal-safety.test.ts(28,32): error TS2352: Conversion of type '() => Promise<never>' to type '<T extends ProductFindFirstArgs>(args?: SelectSubset<T, ProductFindFirstArgs<DefaultArgs>> | undefined) => Prisma__ProductClient<GetFindResult<$ProductPayload<DefaultArgs>, T, {}> | null, null, DefaultArgs>' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Promise<never>' is missing the following properties from type 'Prisma__ProductClient<{ id: string; title: string; source: string; image: string | null; slug: string; price: Decimal; inStock: boolean; isFixture: boolean; sku: string; mrp: Decimal | null; ... 15 more ...; duplicateReview: boolean; } | { ...; } | null, null, DefaultArgs>': wishlistItems, priceAlerts, clickEvents
+tests/frontend-legal-safety.test.ts(37,43): error TS2704: The operand of a 'delete' operator cannot be a read-only property.

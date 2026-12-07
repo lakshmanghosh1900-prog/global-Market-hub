@@ -1,0 +1,177 @@
+
+> global-market-hub@0.1.0 test
+> tsx --test tests/*.test.ts
+
+✔ admin writes require same origin and reject cross-site fetch metadata (10.2359ms)
+✔ click identity is server minted, complete and unique (6.9069ms)
+✔ Cuelinks conversion forwards subid and transactions forward incremental cursor (28.5309ms)
+✔ HMAC requires exact raw payload and configured secret (0.5894ms)
+✖ financial precision, currency, monotonic status and terminal reversal guardrails (0.4158ms)
+✖ ingestion replay does not double count; missing sub_id remains unattributed (0.7713ms)
+✔ cart storage caps anonymous saved items at 50 and deduplicates products (8.5308ms)
+✔ cart storage drops items after their 30-day expiry (0.8868ms)
+✔ server cart cleanup requests deletion only for expired carts (0.3845ms)
+✔ country registry keeps India active and other markets preview-only (3.2437ms)
+✔ taxonomy aliases resolve to canonical categories without price-bracket leakage (7.3272ms)
+prisma:error 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Can't reach database server at `127.0.0.1:1`
+
+Please make sure your database server is running at `127.0.0.1:1`.
+prisma:error 
+Invalid `prisma.product.findMany()` invocation in
+C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:199:43
+
+  196   // or PostgreSQL text-search extensions are not deployed yet.
+  197 }
+  198 
+→ 199 const products = await prisma.product.findMany(
+Can't reach database server at `127.0.0.1:1`
+
+Please make sure your database server is running at `127.0.0.1:1`.
+Product search unavailable; using local fixture products. PrismaClientInitializationError: 
+Invalid `prisma.product.findMany()` invocation in
+C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:199:43
+
+  196   // or PostgreSQL text-search extensions are not deployed yet.
+  197 }
+  198 
+→ 199 const products = await prisma.product.findMany(
+Can't reach database server at `127.0.0.1:1`
+
+Please make sure your database server is running at `127.0.0.1:1`.
+    at $n.handleRequestError (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async l (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async searchProductsWithMeta (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:199:22)
+    at async TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\catalog-search.test.ts:24:18)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+  clientVersion: '5.22.0',
+  errorCode: undefined
+}
+✔ search combines the complete price bracket and relevance query (4072.3604ms)
+✔ inactive market search never falls through to India inventory (4.3166ms)
+✔ chat returns structured links and does not present fixture products as seller-eligible (0.9524ms)
+✔ redirect validation rejects generic seller homepages and placeholder HMAC configuration (0.4167ms)
+✔ Cuelinks campaigns paginate with the documented Token authorization (23.0438ms)
+✔ Cuelinks offers are validated, paginated and deduplicated by the caller (0.816ms)
+✔ placeholder Cuelinks credentials do not make network calls (2.6128ms)
+✔ Cuelinks conversion validates original URL and tracking response (1.0408ms)
+✔ Cuelinks affiliated false remains an explicit non-eligible result (0.8525ms)
+✔ malformed provider data and provider errors fail safely (0.9769ms)
+✔ Cuelinks offers are not eligible before their start date or after their end date (1.6304ms)
+✔ curated CSV parser preserves quoted commas (1.5927ms)
+✔ curated import rejects generic homepages, invalid merchants, brackets and categories before database writes (6.6895ms)
+✔ affiliate tracking is added without dropping existing query parameters (2.2911ms)
+✔ every Amazon decorator call enforces the production Associates tag (6.8698ms)
+✔ the /out handler requires an authoritative product identifier (3.4877ms)
+✔ feed URLs are refetched from the list endpoint on a sync run (1.3778ms)
+✔ Flipkart feed URLs are restricted before credentialed fetching (0.2568ms)
+✔ affiliate redirect tokens are signed and restricted to approved merchant hosts (0.5887ms)
+✔ shared upsert policies cover OOS retention and three-run delisting (1.1836ms)
+✔ title dedup normalizes brand-style feed titles (0.3954ms)
+✔ Flipkart product normalization injects affid and maps common taxonomy labels (0.7186ms)
+✔ empty syncs are rejected before missing-run delisting can run (0.7628ms)
+Catalog database unavailable. Error: Offline database fixture
+    at Proxy.import_db.prisma.product.findMany (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:27:52)
+    at getProductsForBracket (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:123:43)
+    at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:29:28)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+Product lookup unavailable. Error: Offline database fixture
+    at Proxy.import_db.prisma.product.findFirst (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:28:53)
+    at getProductBySlug (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:147:42)
+    at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:30:24)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+Product search unavailable; using local fixture products. Error: Offline database fixture
+    at Proxy.import_db.prisma.product.findMany (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:27:52)
+    at searchProductsWithMeta (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:199:43)
+    at async TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:31:23)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+Catalog database unavailable. Error: Offline database fixture
+    at Proxy.import_db.prisma.product.findMany (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:27:52)
+    at getProductsForBracket (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:123:43)
+    at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:33:22)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+✔ production catalog rejects fixture fallback on empty results and database failure (13.5799ms)
+✔ legal configuration detects placeholders and suppresses incomplete organization data (1.0384ms)
+✖ metadata and offer UI describe affiliate discovery and disclose validity (5.3249ms)
+✔ optional chat persistence defaults off and withdrawal deletes history (0.4864ms)
+✔ subscribe rejects malformed, null, array, and invalid preference JSON bodies (14.4696ms)
+✔ validation normalizes bounded email and international/local optional phones (0.5145ms)
+✔ consent and WhatsApp opt-in boundaries prevent unapproved data from being persisted (1.3795ms)
+✔ subscribe upsert keeps normalized fields, server timestamps, Decimal(10,2) price, and a single-use token (1.2462ms)
+✔ verification is atomic, active-only, and single-use (0.4423ms)
+✔ unsubscribe clears pending tokens so an old link cannot reactivate the record (0.3017ms)
+✔ price alert targets accept bounded Decimal(10,2) values only (0.7628ms)
+✔ sliding window expires hits and bounds keys without evicting active protection (2.0643ms)
+✔ HTTP enforcement returns 429 and Retry-After despite spoofed forwarding headers (23.978ms)
+✔ guest sessions reject missing secrets, tampering, malformed and expired tokens (1.6356ms)
+✔ admin cookies exclude credentials and enforce signature, expiry and origin (5.2568ms)
+✔ logout rejects replay and cross-origin logout preserves session (11.6703ms)
+✔ legacy migration is time boxed and never downgrades a forged signature (3.6047ms)
+ℹ tests 51
+ℹ suites 0
+ℹ pass 48
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4493.7482
+
+✖ failing tests:
+
+test at tests\attribution-reconciliation.test.ts:38:1
+✖ financial precision, currency, monotonic status and terminal reversal guardrails (0.4158ms)
+  TypeError [Error]: Cannot convert undefined or null to object
+      at Object.values (<anonymous>)
+      at parseConversion (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\reconciliation.ts:11:151)
+      at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\attribution-reconciliation.test.ts:39:15)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests\attribution-reconciliation.test.ts:53:1
+✖ ingestion replay does not double count; missing sub_id remains unattributed (0.7713ms)
+  TypeError [Error]: Cannot convert undefined or null to object
+      at Object.values (<anonymous>)
+      at parseConversion (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\reconciliation.ts:11:151)
+      at ingestConversion (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\reconciliation.ts:31:22)
+      at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\attribution-reconciliation.test.ts:71:25)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests\frontend-legal-safety.test.ts:63:1
+✖ metadata and offer UI describe affiliate discovery and disclose validity (5.3249ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(!/Freshly synced Flipkart|Flipkart finds under/.test(layout))
+  
+      at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:66:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

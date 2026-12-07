@@ -88,7 +88,7 @@ export function ProductDetail({ product, related, offers = [product], country }:
         {related.length ? <section className="related-section" aria-labelledby="related-title"><p className="eyebrow">Continue exploring</p><h2 id="related-title">More in {categoryName(product.category)}</h2><div className="related-grid">{related.map((item) => <Link className="related-card" href={`/${country}/product/${item.slug}`} key={item.id}><span>{item.merchant}</span><strong>{item.title}</strong><b>{currency.format(item.price)}</b></Link>)}</div></section> : null}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(productJsonLd) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbJsonLd) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(organizationJsonLd()) }} />
+        {organizationJsonLd() ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(organizationJsonLd()) }} /> : null}
       </main>
     </>
   );

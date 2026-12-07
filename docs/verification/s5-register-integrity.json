@@ -1,0 +1,10 @@
+{
+  "exitCode": 0,
+  "findings": 46,
+  "records": 36,
+  "columns": 18,
+  "actionableIDsMappedExactlyOnce": 40,
+  "approvedMergesPreserved": true,
+  "historicalDispositionAndPriorityPreserved": true,
+  "semanticHistoricalClosures": "NOT VERIFIED"
+}

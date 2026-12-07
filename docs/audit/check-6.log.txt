@@ -1,0 +1,98 @@
+
+> global-market-hub@0.1.0 build
+> next build
+
+   ▲ Next.js 15.5.28
+
+   Creating an optimized production build ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (114kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (268kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled successfully in 9.2s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/27) ...
+   Generating static pages (6/27) 
+   Generating static pages (13/27) 
+   Generating static pages (20/27) 
+prisma:error 
+Invalid `prisma.product.findMany()` invocation:
+
+
+Can't reach database server at `127.0.0.1:1`
+
+Please make sure your database server is running at `127.0.0.1:1`.
+Product search unavailable; using local fixture products. Error [PrismaClientInitializationError]: 
+Invalid `prisma.product.findMany()` invocation:
+
+
+Can't reach database server at `127.0.0.1:1`
+
+Please make sure your database server is running at `127.0.0.1:1`.
+    at async o (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\.next\server\app\api\v1\search\route.js:5:2310)
+    at async n (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\.next\server\app\api\v1\search\route.js:5:999)
+    at async n (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\.next\server\chunks\6662.js:1:3994) {
+  clientVersion: '5.22.0',
+  errorCode: undefined
+}
+ ✓ Generating static pages (27/27)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                    2.51 kB         117 kB
+├ ○ /_not-found                             1 kB         104 kB
+├ ƒ /[country]                           2.51 kB         117 kB
+├ ƒ /[country]/about                     1.82 kB         116 kB
+├ ƒ /[country]/account                      2 kB         186 kB
+├ ƒ /[country]/affiliate-disclosure      1.82 kB         116 kB
+├ ƒ /[country]/c/[category]              2.51 kB         117 kB
+├ ƒ /[country]/categories                 1.8 kB         116 kB
+├ ƒ /[country]/deals                      1.8 kB         116 kB
+├ ƒ /[country]/grievance                 1.82 kB         116 kB
+├ ƒ /[country]/hubs/[hub]                2.51 kB         117 kB
+├ ƒ /[country]/login                     2.96 kB         187 kB
+├ ƒ /[country]/privacy                   1.82 kB         116 kB
+├ ƒ /[country]/product/[slug]            2.51 kB         117 kB
+├ ƒ /[country]/search                    2.51 kB         117 kB
+├ ƒ /[country]/shipping-policy           1.82 kB         116 kB
+├ ƒ /[country]/sitemap.xml                 200 B         103 kB
+├ ƒ /[country]/terms                     1.82 kB         116 kB
+├ ƒ /[country]/under/[bracket]           2.51 kB         117 kB
+├ ƒ /[country]/wishlist                  4.82 kB         119 kB
+├ ƒ /admin/clicks                          200 B         103 kB
+├ ƒ /admin/curated-upload                  200 B         103 kB
+├ ƒ /api/alerts/subscribe                  200 B         103 kB
+├ ƒ /api/alerts/unsubscribe                200 B         103 kB
+├ ƒ /api/alerts/verify                     200 B         103 kB
+├ ƒ /api/cart                              200 B         103 kB
+├ ƒ /api/chat                              200 B         103 kB
+├ ƒ /api/commerce/merge                    200 B         103 kB
+├ ƒ /api/commerce/state                    200 B         103 kB
+├ ƒ /api/cron/cart-cleanup                 200 B         103 kB
+├ ƒ /api/cron/category-reindex             200 B         103 kB
+├ ƒ /api/cron/cuelinks-deals-sync          200 B         103 kB
+├ ƒ /api/cron/delist                       200 B         103 kB
+├ ƒ /api/cron/ingest                       200 B         103 kB
+├ ƒ /api/cron/price-check                  200 B         103 kB
+├ ƒ /api/price-alerts                      200 B         103 kB
+├ ƒ /api/v1/cuelinks/status                200 B         103 kB
+├ ƒ /api/v1/deals/redirect                 200 B         103 kB
+├ ƒ /api/v1/ingest/status                  200 B         103 kB
+├ ƒ /api/v1/redirect/token                 200 B         103 kB
+├ ƒ /api/v1/search                         200 B         103 kB
+├ ƒ /api/wishlist                          200 B         103 kB
+├ ○ /manifest.webmanifest                  200 B         103 kB
+├ ƒ /out                                   200 B         103 kB
+├ ○ /robots.txt                            200 B         103 kB
+└ ○ /sitemap.xml                           200 B         103 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/1255-dc3ddf72a1dc71a7.js      46.6 kB
+  ├ chunks/4bd1b696-f785427dddbba9fb.js  54.2 kB
+  └ other shared chunks (total)             2 kB
+
+
+ƒ Middleware                             95.3 kB
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

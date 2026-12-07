@@ -1,3 +1,4 @@
+import { rateLimit } from "@/lib/rate-limit";
 import { NextResponse } from "next/server";
 import { adminCookieHeader, isAdminRequest } from "@/lib/admin";
 import { importCuratedCsv } from "@/lib/curated-upload";
@@ -9,6 +10,8 @@ function uploadPage(message = "") {
 }
 
 export async function GET(request: Request) {
+  const limited = rateLimit(request);
+  if (limited) return limited;
   if (!isAdminRequest(request)) return NextResponse.json({ error: "Admin authentication required" }, { status: 401 });
   const response = new NextResponse(uploadPage(), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
   const cookie = adminCookieHeader();
@@ -17,6 +20,8 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
+  const limited = rateLimit(request);
+  if (limited) return limited;
   if (!isAdminRequest(request)) return NextResponse.json({ error: "Admin authentication required" }, { status: 401 });
   const form = await request.formData();
   const file = form.get("file");

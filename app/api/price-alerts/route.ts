@@ -1,3 +1,4 @@
+import { rateLimit } from "@/lib/rate-limit";
 import { NextResponse } from "next/server";
 import { getCommerceIdentity, setGuestCookie } from "@/lib/commerce-auth";
 import { prisma } from "@/lib/db";
@@ -20,6 +21,8 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
+  const limited = rateLimit(request);
+  if (limited) return limited;
   const identity = await getCommerceIdentity();
   let body: { productId?: string; targetPrice?: number; email?: string };
   try {

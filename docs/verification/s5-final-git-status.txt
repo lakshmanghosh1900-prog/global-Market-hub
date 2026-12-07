@@ -1,0 +1,161 @@
+## main...origin/main
+ M .dockerignore
+ M .eslintrc.json
+ M .github/workflows/pr-quality.yml
+ M .nvmrc
+ M Dockerfile
+ M app/[country]/deals/page.tsx
+ M app/[country]/privacy/page.tsx
+ M app/admin/clicks/route.ts
+ M app/admin/curated-upload/route.ts
+ M app/api/alerts/subscribe/route.ts
+ M app/api/chat/route.ts
+ M app/api/price-alerts/route.ts
+ M app/api/v1/deals/redirect/route.ts
+ M app/api/v1/redirect/token/route.ts
+ M app/layout.tsx
+ M app/out/route.ts
+ M components/affiliate-disclosure.tsx
+ M components/chat-widget.tsx
+ M components/legal-page.tsx
+ M components/market-home.tsx
+ M components/product-detail.tsx
+ M components/site-footer.tsx
+ M lib/admin.ts
+ M lib/commerce-auth.ts
+ M lib/connectors/cuelinks.ts
+ M lib/products.ts
+ M lib/products/upsert.ts
+ M lib/seo.ts
+ M next.config.mjs
+ M package-lock.json
+ M package.json
+ M prisma/schema.prisma
+ M vercel.json
+?? .github/workflows/ci.yml
+?? app/admin/logout/route.ts
+?? app/admin/revenue/route.ts
+?? app/api/cron/reconcile/route.ts
+?? app/api/health/route.ts
+?? app/api/webhooks/cuelinks/route.ts
+?? components/consent-banner.tsx
+?? docs/audit/BASELINE_INVENTORY.md
+?? docs/audit/DEPENDENCY_RISK_AUDIT.md
+?? docs/audit/FINAL_LOCAL_AUDIT.md
+?? docs/audit/LOCAL_CHANGE_LEDGER.md
+?? docs/audit/MODEL_ASSESSMENT.md
+?? docs/audit/STAGE_6_LAUNCH_READINESS_REPORT.md
+?? docs/audit/check-1.log.txt
+?? docs/audit/check-2.log.txt
+?? docs/audit/check-3.log.txt
+?? docs/audit/check-4.log.txt
+?? docs/audit/check-5.log.txt
+?? docs/audit/check-6.log.txt
+?? docs/audit/check-results.json
+?? docs/audit/final-check-0.log.txt
+?? docs/audit/final-check-1.log.txt
+?? docs/audit/final-check-2.log.txt
+?? docs/audit/final-check-3.log.txt
+?? docs/audit/final-check-results.json
+?? docs/audit/ignored-baseline.json
+?? docs/audit/ignored-preservation-result.json
+?? docs/operations/RELEASE_AND_RECOVERY_RUNBOOK.md
+?? docs/operations/RUNBOOK.md
+?? docs/remediation/PHASE_B_36_REMEDIATION_RECORDS.md
+?? docs/remediation/STAGE_1_VERIFICATION.md
+?? docs/remediation/STAGE_3_VERIFICATION.md
+?? docs/remediation/STAGE_4_VERIFICATION.md
+?? docs/remediation/STAGE_6_VERIFICATION.md
+?? docs/remediation/WORKSTREAMS.md
+?? docs/remediation/phase-b-remediation-register.json
+?? docs/remediation/register.schema.json
+?? docs/verification/FINAL_VERIFICATION_REPORT.md
+?? docs/verification/STAGE_5_FILE_INVENTORY.md
+?? docs/verification/s3-before.prisma
+?? docs/verification/s5-entry-git-status.txt
+?? docs/verification/s5-entry-ignored.json
+?? docs/verification/s5-final-1.txt
+?? docs/verification/s5-final-2.txt
+?? docs/verification/s5-final-3.txt
+?? docs/verification/s5-final-4.txt
+?? docs/verification/s5-final-5.txt
+?? docs/verification/s5-final-6.txt
+?? docs/verification/s5-final-7.txt
+?? docs/verification/s5-final-8.txt
+?? docs/verification/s5-final-git-status.txt
+?? docs/verification/s5-final-results.json
+?? docs/verification/s5-gate-1.txt
+?? docs/verification/s5-gate-2.txt
+?? docs/verification/s5-gate-3.txt
+?? docs/verification/s5-gate-4.txt
+?? docs/verification/s5-gate-5.txt
+?? docs/verification/s5-gate-6.txt
+?? docs/verification/s5-gate-7.txt
+?? docs/verification/s5-gate-8.txt
+?? docs/verification/s5-gate-9.txt
+?? docs/verification/s5-ignored-preservation.json
+?? docs/verification/s5-post-document-diff-check.txt
+?? docs/verification/s5-register-integrity.json
+?? docs/verification/s5-results.json
+?? docs/verification/s5-runtime-results.json
+?? docs/verification/s5-runtime-server.txt
+?? docs/verification/s5-verified-1.txt
+?? docs/verification/s5-verified-2.txt
+?? docs/verification/s5-verified-3.txt
+?? docs/verification/s5-verified-4.txt
+?? docs/verification/s5-verified-5.txt
+?? docs/verification/s5-verified-6.txt
+?? docs/verification/s5-verified-7.txt
+?? docs/verification/s5-verified-8.txt
+?? docs/verification/s5-verified-9.txt
+?? docs/verification/s5-verified-results.json
+?? docs/verification/stage-4-1.txt
+?? docs/verification/stage-4-2.txt
+?? docs/verification/stage-4-3.txt
+?? docs/verification/stage-4-4.txt
+?? docs/verification/stage-4-5.txt
+?? docs/verification/stage-4-6.txt
+?? docs/verification/stage-4-git-status.txt
+?? docs/verification/stage-4-ignored-preservation.json
+?? docs/verification/stage-4-repeat-1.txt
+?? docs/verification/stage-4-repeat-2.txt
+?? docs/verification/stage-4-repeat-3.txt
+?? docs/verification/stage-4-repeat-4.txt
+?? docs/verification/stage-4-repeat-5.txt
+?? docs/verification/stage-4-repeat-6.txt
+?? docs/verification/stage-4-repeat-baseline.json
+?? docs/verification/stage-4-repeat-preservation.json
+?? docs/verification/stage-4-repeat-results.json
+?? docs/verification/stage-4-rerun-1.txt
+?? docs/verification/stage-4-rerun-2.txt
+?? docs/verification/stage-4-rerun-3.txt
+?? docs/verification/stage-4-rerun-4.txt
+?? docs/verification/stage-4-rerun-5.txt
+?? docs/verification/stage-4-rerun-6.txt
+?? docs/verification/stage-4-rerun-7.txt
+?? docs/verification/stage-4-rerun-results.json
+?? docs/verification/stage-4-results.json
+?? docs/verification/stage-5-file-inventory.json
+?? docs/verification/stage6/attempt2-results.json
+?? docs/verification/stage6/final-results.json
+?? docs/verification/stage6/git-entry-context.txt
+?? docs/verification/stage6/ignored-entry.json
+?? docs/verification/stage6/ignored-preservation.json
+?? docs/verification/stage6/results.json
+?? docs/verification/stage6/run_checks.py
+?? lib/attribution.ts
+?? lib/guest-session.ts
+?? lib/legal-readiness.ts
+?? lib/operational-logging.ts
+?? lib/rate-limit.ts
+?? lib/reconciliation.ts
+?? lib/storage-consent.ts
+?? prisma/migrations/20261207000008_attribution_reconciliation/migration.sql
+?? scripts/check-secrets.mjs
+?? tests/admin-origin.test.ts
+?? tests/attribution-reconciliation.test.ts
+?? tests/frontend-legal-safety.test.ts
+?? tests/health-infra.test.ts
+?? tests/rate-limit.test.ts
+?? tests/session-security.test.ts
+?? tests/stage5-ops-health.test.ts

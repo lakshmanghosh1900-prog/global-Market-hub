@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "status",
+    "headings",
+    "findings",
+    "records"
+  ],
+  "properties": {
+    "findings": {
+      "type": "array",
+      "minItems": 46,
+      "maxItems": 46
+    },
+    "records": {
+      "type": "array",
+      "minItems": 36,
+      "maxItems": 36,
+      "items": {
+        "type": "object",
+        "required": [
+          "Remediation ID",
+          "Original Finding IDs",
+          "Priority",
+          "Historical Disposition",
+          "Current Evidence Status",
+          "Root Cause",
+          "Affected Source Paths",
+          "Protected Files / Boundaries",
+          "Security and Business Impact",
+          "Proposed Technical Correction",
+          "Dependencies",
+          "External Prerequisites",
+          "Rollback / Recovery Strategy",
+          "Positive Acceptance Tests",
+          "Negative / Abuse / Security Tests",
+          "Regression / Operational Tests",
+          "Closure Evidence",
+          "Human Approval / Gate Requirements"
+        ],
+        "minProperties": 18,
+        "maxProperties": 18
+      }
+    }
+  }
+}

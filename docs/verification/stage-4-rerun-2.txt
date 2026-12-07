@@ -1,0 +1,36 @@
+Catalog database unavailable. Error: Offline database fixture
+    at Proxy.import_db.prisma.product.findMany (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:27:52)
+    at getProductsForBracket (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:123:43)
+    at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:29:28)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+Product lookup unavailable. Error: Offline database fixture
+    at Proxy.import_db.prisma.product.findFirst (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:28:53)
+    at getProductBySlug (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:147:42)
+    at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:30:24)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+Product search unavailable. Error: Offline database fixture
+    at Proxy.import_db.prisma.product.findMany (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:27:52)
+    at searchProductsWithMeta (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:199:43)
+    at async TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:31:23)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+Catalog database unavailable. Error: Offline database fixture
+    at Proxy.import_db.prisma.product.findMany (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:27:52)
+    at getProductsForBracket (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:123:43)
+    at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:33:22)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+✔ production catalog rejects fixture fallback on empty results and database failure (358.5064ms)
+✔ legal configuration detects placeholders and suppresses incomplete organization data (0.9428ms)
+✔ metadata and offer UI describe affiliate discovery and disclose validity (0.8402ms)
+✔ optional chat persistence defaults off and withdrawal deletes history (0.4455ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 654.3433

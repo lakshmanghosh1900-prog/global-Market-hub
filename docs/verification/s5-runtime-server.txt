@@ -1,0 +1,8 @@
+   ▲ Next.js 15.5.28
+   - Local:        http://127.0.0.1:54882
+   - Network:      http://127.0.0.1:54882
+
+ ✓ Starting...
+ ⚠ "next start" does not work with "output: standalone" configuration. Use "node .next/standalone/server.js" instead.
+ ✓ Ready in 422ms
+{"event":"health_checked","service":"global-market-hub","mode":"production"}

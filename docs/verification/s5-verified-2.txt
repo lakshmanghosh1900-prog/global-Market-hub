@@ -1,0 +1,14 @@
+{"event":"health_checked","service":"global-market-hub","mode":"unknown"}
+{"event":"health_checked","service":"global-market-hub","mode":"unknown"}
+{"event":"health_checked","service":"global-market-hub","mode":"unknown"}
+✔ health reports configuration only and never returns connection strings or provider secrets (22.7456ms)
+✔ health imports no database or provider transport and Docker excludes sensitive build context (0.9937ms)
+✔ secret-pattern gate accepts placeholders but rejects environment files and credential patterns (65.9267ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 318.8251

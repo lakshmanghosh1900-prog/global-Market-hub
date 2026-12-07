@@ -1,0 +1,160 @@
+
+> global-market-hub@0.1.0 test
+> tsx --test tests/*.test.ts
+
+✔ admin writes require same origin and reject cross-site fetch metadata (7.3037ms)
+✔ click identity is server minted, complete and unique (4.9437ms)
+✔ Cuelinks conversion forwards subid and transactions forward incremental cursor (45.8064ms)
+✔ HMAC requires exact raw payload and configured secret (0.6495ms)
+✔ financial precision, currency, monotonic status and terminal reversal guardrails (2.9972ms)
+✔ ingestion replay does not double count; missing sub_id remains unattributed (2.9384ms)
+✔ cart storage caps anonymous saved items at 50 and deduplicates products (7.438ms)
+✔ cart storage drops items after their 30-day expiry (0.7809ms)
+✔ server cart cleanup requests deletion only for expired carts (0.3631ms)
+✔ country registry keeps India active and other markets preview-only (14.3926ms)
+✔ taxonomy aliases resolve to canonical categories without price-bracket leakage (77.4414ms)
+prisma:error 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Can't reach database server at `127.0.0.1:1`
+
+Please make sure your database server is running at `127.0.0.1:1`.
+prisma:error 
+Invalid `prisma.product.findMany()` invocation in
+C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:199:43
+
+  196   // or PostgreSQL text-search extensions are not deployed yet.
+  197 }
+  198 
+→ 199 const products = await prisma.product.findMany(
+Can't reach database server at `127.0.0.1:1`
+
+Please make sure your database server is running at `127.0.0.1:1`.
+Product search unavailable. PrismaClientInitializationError: 
+Invalid `prisma.product.findMany()` invocation in
+C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:199:43
+
+  196   // or PostgreSQL text-search extensions are not deployed yet.
+  197 }
+  198 
+→ 199 const products = await prisma.product.findMany(
+Can't reach database server at `127.0.0.1:1`
+
+Please make sure your database server is running at `127.0.0.1:1`.
+    at $n.handleRequestError (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async l (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async searchProductsWithMeta (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:199:22)
+    at async TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\catalog-search.test.ts:24:18)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+  clientVersion: '5.22.0',
+  errorCode: undefined
+}
+✔ search combines the complete price bracket and relevance query (4078.6382ms)
+✔ inactive market search never falls through to India inventory (4.4884ms)
+✔ chat returns structured links and does not present fixture products as seller-eligible (1.0007ms)
+✔ redirect validation rejects generic seller homepages and placeholder HMAC configuration (0.4388ms)
+✔ Cuelinks campaigns paginate with the documented Token authorization (28.5747ms)
+✔ Cuelinks offers are validated, paginated and deduplicated by the caller (3.6288ms)
+✔ placeholder Cuelinks credentials do not make network calls (0.7237ms)
+✔ Cuelinks conversion validates original URL and tracking response (0.7315ms)
+✔ Cuelinks affiliated false remains an explicit non-eligible result (0.6591ms)
+✔ malformed provider data and provider errors fail safely (3.9752ms)
+✔ Cuelinks offers are not eligible before their start date or after their end date (2.2023ms)
+✔ curated CSV parser preserves quoted commas (1.8819ms)
+✔ curated import rejects generic homepages, invalid merchants, brackets and categories before database writes (13.4338ms)
+✔ affiliate tracking is added without dropping existing query parameters (1.7069ms)
+✔ every Amazon decorator call enforces the production Associates tag (12.5654ms)
+✔ the /out handler requires an authoritative product identifier (6.4646ms)
+✔ feed URLs are refetched from the list endpoint on a sync run (1.7845ms)
+✔ Flipkart feed URLs are restricted before credentialed fetching (0.3357ms)
+✔ affiliate redirect tokens are signed and restricted to approved merchant hosts (0.7801ms)
+✔ shared upsert policies cover OOS retention and three-run delisting (1.4685ms)
+✔ title dedup normalizes brand-style feed titles (0.384ms)
+✔ Flipkart product normalization injects affid and maps common taxonomy labels (0.8251ms)
+✔ empty syncs are rejected before missing-run delisting can run (0.7894ms)
+Catalog database unavailable. Error: Offline database fixture
+    at Proxy.import_db.prisma.product.findMany (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:27:52)
+    at getProductsForBracket (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:123:43)
+    at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:29:28)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+Product lookup unavailable. Error: Offline database fixture
+    at Proxy.import_db.prisma.product.findFirst (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:28:53)
+    at getProductBySlug (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:147:42)
+    at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:30:24)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+Product search unavailable. Error: Offline database fixture
+    at Proxy.import_db.prisma.product.findMany (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:27:52)
+    at searchProductsWithMeta (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:199:43)
+    at async TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:31:23)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+Catalog database unavailable. Error: Offline database fixture
+    at Proxy.import_db.prisma.product.findMany (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:27:52)
+    at getProductsForBracket (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:123:43)
+    at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\frontend-legal-safety.test.ts:33:22)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+✔ production catalog rejects fixture fallback on empty results and database failure (12.9347ms)
+✔ legal configuration detects placeholders and suppresses incomplete organization data (1.1076ms)
+✔ metadata and offer UI describe affiliate discovery and disclose validity (0.644ms)
+✔ optional chat persistence defaults off and withdrawal deletes history (0.4657ms)
+{"event":"health_checked","service":"global-market-hub","mode":"unknown"}
+{"event":"health_checked","service":"global-market-hub","mode":"unknown"}
+{"event":"health_checked","service":"global-market-hub","mode":"unknown"}
+✔ health reports configuration only and never returns connection strings or provider secrets (29.8847ms)
+✔ health imports no database or provider transport and Docker excludes sensitive build context (1.0791ms)
+✔ subscribe rejects malformed, null, array, and invalid preference JSON bodies (15.4268ms)
+✔ validation normalizes bounded email and international/local optional phones (0.5339ms)
+✔ consent and WhatsApp opt-in boundaries prevent unapproved data from being persisted (1.4001ms)
+✔ subscribe upsert keeps normalized fields, server timestamps, Decimal(10,2) price, and a single-use token (1.348ms)
+✔ verification is atomic, active-only, and single-use (0.365ms)
+✔ unsubscribe clears pending tokens so an old link cannot reactivate the record (0.315ms)
+✔ price alert targets accept bounded Decimal(10,2) values only (0.7526ms)
+✔ sliding window expires hits and bounds keys without evicting active protection (1.608ms)
+✔ HTTP enforcement returns 429 and Retry-After despite spoofed forwarding headers (52.8429ms)
+✔ guest sessions reject missing secrets, tampering, malformed and expired tokens (2.5133ms)
+✔ admin cookies exclude credentials and enforce signature, expiry and origin (8.0161ms)
+✔ logout rejects replay and cross-origin logout preserves session (19.3121ms)
+✔ legacy migration is time boxed and never downgrades a forged signature (6.2025ms)
+{"event":"health_checked","service":"global-market-hub","mode":"unknown"}
+✔ health is live with missing configuration and does not claim dependency readiness (36.1783ms)
+✔ health and structured logs disclose booleans only, never synthetic secret values (1.158ms)
+✔ Docker packaging has isolated stages, nonroot standalone runtime and no baked credentials (1.7001ms)
+✖ CI includes deterministic gates and a blocking audit without deployment (9.5362ms)
+ℹ tests 57
+ℹ suites 0
+ℹ pass 56
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4633.3103
+
+✖ failing tests:
+
+test at tests\stage5-ops-health.test.ts:54:1
+✖ CI includes deterministic gates and a blocking audit without deployment (9.5362ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(!/vercel deploy|docker push|migrate deploy|secrets\./.test(workflow))
+  
+      at TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\stage5-ops-health.test.ts:57:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

@@ -1,0 +1,8 @@
+{
+  "exitCode": 0,
+  "checks": [
+    "GET /api/health: HTTP 200; production; configuration-only flags; no secret leakage; no-store",
+    "POST /api/health: HTTP 405"
+  ],
+  "scope": "Built Next production server on loopback; no database or provider calls"
+}

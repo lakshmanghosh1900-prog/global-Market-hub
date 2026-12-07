@@ -1,15 +1,28 @@
-FROM node:20-alpine
-
-RUN apk add --no-cache openssl
+FROM node:24-bookworm-slim AS base
 WORKDIR /app
-ENV DATABASE_URL=postgresql://user:pass@localhost:5432/global_market_hub
+RUN apt-get update && apt-get install -y --no-install-recommends openssl && rm -rf /var/lib/apt/lists/*
+ENV NEXT_TELEMETRY_DISABLED=1
 
+FROM base AS deps
 COPY package.json package-lock.json ./
 COPY prisma ./prisma
-RUN npm ci --include=dev
-COPY . .
-RUN npm run build
-ENV NODE_ENV=production
+RUN npm ci --ignore-scripts --include=dev
+RUN npm run prisma:generate
 
+FROM base AS builder
+COPY --from=deps /app/node_modules ./node_modules
+COPY . .
+# No runtime credentials or database are needed to compile the application.
+RUN npm run build
+
+FROM base AS runner
+ENV NODE_ENV=production
+ENV PORT=3000
+ENV HOSTNAME=0.0.0.0
+COPY --from=builder --chown=node:node /app/.next/standalone ./
+COPY --from=builder --chown=node:node /app/.next/static ./.next/static
+COPY --from=builder --chown=node:node /app/public ./public
+USER node
 EXPOSE 3000
-CMD ["npm", "start"]
+HEALTHCHECK --interval=30s --timeout=5s --start-period=30s CMD node -e "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+CMD ["node", "server.js"]

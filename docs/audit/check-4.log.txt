@@ -1,0 +1,89 @@
+
+> global-market-hub@0.1.0 test
+> tsx --test tests/*.test.ts
+
+✔ cart storage caps anonymous saved items at 50 and deduplicates products (7.0788ms)
+✔ cart storage drops items after their 30-day expiry (0.8018ms)
+✔ server cart cleanup requests deletion only for expired carts (0.3807ms)
+✔ country registry keeps India active and other markets preview-only (2.0418ms)
+✔ taxonomy aliases resolve to canonical categories without price-bracket leakage (213.2317ms)
+prisma:error 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Can't reach database server at `127.0.0.1:1`
+
+Please make sure your database server is running at `127.0.0.1:1`.
+prisma:error 
+Invalid `prisma.product.findMany()` invocation in
+C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:199:43
+
+  196   // or PostgreSQL text-search extensions are not deployed yet.
+  197 }
+  198 
+→ 199 const products = await prisma.product.findMany(
+Can't reach database server at `127.0.0.1:1`
+
+Please make sure your database server is running at `127.0.0.1:1`.
+Product search unavailable; using local fixture products. PrismaClientInitializationError: 
+Invalid `prisma.product.findMany()` invocation in
+C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:199:43
+
+  196   // or PostgreSQL text-search extensions are not deployed yet.
+  197 }
+  198 
+→ 199 const products = await prisma.product.findMany(
+Can't reach database server at `127.0.0.1:1`
+
+Please make sure your database server is running at `127.0.0.1:1`.
+    at $n.handleRequestError (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async l (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async searchProductsWithMeta (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\lib\products.ts:199:22)
+    at async TestContext.<anonymous> (C:\Users\User\AppData\Local\Temp\gmh-local-audit-1klhm514\tests\catalog-search.test.ts:24:18)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+  clientVersion: '5.22.0',
+  errorCode: undefined
+}
+✔ search combines the complete price bracket and relevance query (4073.0982ms)
+✔ inactive market search never falls through to India inventory (7.3138ms)
+✔ chat returns structured links and does not present fixture products as seller-eligible (1.5775ms)
+✔ redirect validation rejects generic seller homepages and placeholder HMAC configuration (0.6317ms)
+✔ Cuelinks campaigns paginate with the documented Token authorization (46.6983ms)
+✔ Cuelinks offers are validated, paginated and deduplicated by the caller (0.8488ms)
+✔ placeholder Cuelinks credentials do not make network calls (0.7417ms)
+✔ Cuelinks conversion validates original URL and tracking response (0.7405ms)
+✔ Cuelinks affiliated false remains an explicit non-eligible result (0.4503ms)
+✔ malformed provider data and provider errors fail safely (0.9528ms)
+✔ Cuelinks offers are not eligible before their start date or after their end date (1.403ms)
+✔ curated CSV parser preserves quoted commas (2.8423ms)
+✔ curated import rejects generic homepages, invalid merchants, brackets and categories before database writes (349.502ms)
+✔ affiliate tracking is added without dropping existing query parameters (3.4826ms)
+✔ every Amazon decorator call enforces the production Associates tag (199.5722ms)
+✔ the /out handler requires an authoritative product identifier (5.8001ms)
+✔ feed URLs are refetched from the list endpoint on a sync run (1.6392ms)
+✔ Flipkart feed URLs are restricted before credentialed fetching (0.2335ms)
+✔ affiliate redirect tokens are signed and restricted to approved merchant hosts (0.6301ms)
+✔ shared upsert policies cover OOS retention and three-run delisting (1.2154ms)
+✔ title dedup normalizes brand-style feed titles (0.3663ms)
+✔ Flipkart product normalization injects affid and maps common taxonomy labels (0.636ms)
+✔ empty syncs are rejected before missing-run delisting can run (0.7727ms)
+✔ subscribe rejects malformed, null, array, and invalid preference JSON bodies (17.3771ms)
+✔ validation normalizes bounded email and international/local optional phones (0.6955ms)
+✔ consent and WhatsApp opt-in boundaries prevent unapproved data from being persisted (1.576ms)
+✔ subscribe upsert keeps normalized fields, server timestamps, Decimal(10,2) price, and a single-use token (1.1059ms)
+✔ verification is atomic, active-only, and single-use (0.4167ms)
+✔ unsubscribe clears pending tokens so an old link cannot reactivate the record (0.3208ms)
+✔ price alert targets accept bounded Decimal(10,2) values only (0.7975ms)
+✔ guest sessions reject missing secrets, tampering, malformed and expired tokens (4.2694ms)
+✔ admin cookies exclude credentials and enforce signature, expiry and origin (6.5047ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 37
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4973.8563

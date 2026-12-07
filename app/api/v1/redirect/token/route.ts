@@ -1,3 +1,4 @@
+import { rateLimit } from "@/lib/rate-limit";
 import { NextResponse } from "next/server";
 import { createSignedRedirect, hasRedirectSecret, isAllowedAffiliateUrl } from "@/lib/redirect";
 import { merchantFromHost } from "@/lib/affiliate";
@@ -6,6 +7,8 @@ import { convertCuelinksLink, isCuelinksTrackingUrl } from "@/lib/connectors/cue
 import { hasCuelinksCredentials } from "@/lib/config";
 
 export async function POST(request: Request) {
+  const limited = rateLimit(request);
+  if (limited) return limited;
   let payload: { url?: unknown; productId?: unknown };
   try {
     payload = (await request.json()) as { url?: unknown };

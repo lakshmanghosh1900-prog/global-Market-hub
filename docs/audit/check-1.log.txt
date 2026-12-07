@@ -1,0 +1,10 @@
+✔ guest sessions reject missing secrets, tampering, malformed and expired tokens (1.6973ms)
+✔ admin cookies exclude credentials and enforce signature, expiry and origin (5.6982ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 699.3446

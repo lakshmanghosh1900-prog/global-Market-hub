@@ -1,0 +1,1142 @@
+{
+  "status": "Historical semantic reconciliation INCOMPLETE; local stage engineering gates evidenced separately; external/production AWAITING OWNER / EXTERNAL",
+  "headings": "RECONSTRUCTED",
+  "historicalPriorityTotals": {
+    "P0": 12,
+    "P1": 20,
+    "P2": 7,
+    "P3": 7
+  },
+  "findings": [
+    {
+      "id": "BUS-01",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "BUS-02",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "BUS-03",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "BUS-04",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "BUS-05",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "PRV-01",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "PRV-02",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "PRV-03",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "PRV-04",
+      "historicalDisposition": "BLOCKED",
+      "historicalPriority": null
+    },
+    {
+      "id": "PRV-05",
+      "historicalDisposition": "BLOCKED",
+      "historicalPriority": null
+    },
+    {
+      "id": "PRV-06",
+      "historicalDisposition": "BLOCKED",
+      "historicalPriority": null
+    },
+    {
+      "id": "FE-01",
+      "historicalDisposition": "PARTIALLY CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "FE-02",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "FE-03",
+      "historicalDisposition": "PARTIALLY CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "FE-04",
+      "historicalDisposition": "NOT RUN",
+      "historicalPriority": null
+    },
+    {
+      "id": "FE-05",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "ADM-01",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "ADM-02",
+      "historicalDisposition": "PARTIALLY CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "ADM-03",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "DATA-01",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "DATA-02",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "DATA-03",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "DATA-04",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "DATA-05",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "SEC-01",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "SEC-02",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "SEC-03",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "SEC-04",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "SEC-05",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "SEC-06",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "SEC-07",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "SEC-08",
+      "historicalDisposition": "PARTIALLY CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "SEC-09",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "SEC-10",
+      "historicalDisposition": "PARTIALLY CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "LEG-01",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "LEG-02",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "LEG-03",
+      "historicalDisposition": "PARTIALLY CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "LEG-04",
+      "historicalDisposition": "PARTIALLY CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "INF-01",
+      "historicalDisposition": "BLOCKED",
+      "historicalPriority": null
+    },
+    {
+      "id": "INF-02",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "INF-03",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "INF-04",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "INF-05",
+      "historicalDisposition": "BLOCKED",
+      "historicalPriority": null
+    },
+    {
+      "id": "DOC-01",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "DOC-02",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    },
+    {
+      "id": "DOC-03",
+      "historicalDisposition": "CONFIRMED",
+      "historicalPriority": null
+    }
+  ],
+  "records": [
+    {
+      "Remediation ID": "REM-01",
+      "Original Finding IDs": [
+        "ADM-01",
+        "SEC-02"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "ADM-01": "CONFIRMED",
+        "SEC-02": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-02",
+      "Original Finding IDs": [
+        "ADM-02",
+        "SEC-08"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "ADM-02": "PARTIALLY CONFIRMED",
+        "SEC-08": "PARTIALLY CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-03",
+      "Original Finding IDs": [
+        "BUS-03",
+        "DATA-03"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "BUS-03": "CONFIRMED",
+        "DATA-03": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-04",
+      "Original Finding IDs": [
+        "FE-02",
+        "LEG-01"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "FE-02": "CONFIRMED",
+        "LEG-01": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-05",
+      "Original Finding IDs": [
+        "BUS-01"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "BUS-01": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-06",
+      "Original Finding IDs": [
+        "BUS-02"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "BUS-02": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-07",
+      "Original Finding IDs": [
+        "BUS-04"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "BUS-04": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-08",
+      "Original Finding IDs": [
+        "BUS-05"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "BUS-05": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-09",
+      "Original Finding IDs": [
+        "PRV-01"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "PRV-01": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-10",
+      "Original Finding IDs": [
+        "PRV-02"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "PRV-02": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-11",
+      "Original Finding IDs": [
+        "PRV-03"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "PRV-03": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-12",
+      "Original Finding IDs": [
+        "FE-01"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "FE-01": "PARTIALLY CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-13",
+      "Original Finding IDs": [
+        "FE-03"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "FE-03": "PARTIALLY CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-14",
+      "Original Finding IDs": [
+        "FE-05"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "FE-05": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-15",
+      "Original Finding IDs": [
+        "ADM-03"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "ADM-03": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-16",
+      "Original Finding IDs": [
+        "DATA-01"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "DATA-01": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-17",
+      "Original Finding IDs": [
+        "DATA-02"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "DATA-02": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-18",
+      "Original Finding IDs": [
+        "DATA-04"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "DATA-04": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-19",
+      "Original Finding IDs": [
+        "DATA-05"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "DATA-05": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-20",
+      "Original Finding IDs": [
+        "SEC-01"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "SEC-01": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-21",
+      "Original Finding IDs": [
+        "SEC-03"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "SEC-03": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-22",
+      "Original Finding IDs": [
+        "SEC-04"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "SEC-04": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-23",
+      "Original Finding IDs": [
+        "SEC-05"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "SEC-05": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-24",
+      "Original Finding IDs": [
+        "SEC-06"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "SEC-06": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-25",
+      "Original Finding IDs": [
+        "SEC-07"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "SEC-07": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-26",
+      "Original Finding IDs": [
+        "SEC-09"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "SEC-09": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-27",
+      "Original Finding IDs": [
+        "SEC-10"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "SEC-10": "PARTIALLY CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-28",
+      "Original Finding IDs": [
+        "LEG-02"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "LEG-02": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-29",
+      "Original Finding IDs": [
+        "LEG-03"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "LEG-03": "PARTIALLY CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-30",
+      "Original Finding IDs": [
+        "LEG-04"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "LEG-04": "PARTIALLY CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-31",
+      "Original Finding IDs": [
+        "INF-02"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "INF-02": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-32",
+      "Original Finding IDs": [
+        "INF-03"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "INF-03": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-33",
+      "Original Finding IDs": [
+        "INF-04"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "INF-04": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-34",
+      "Original Finding IDs": [
+        "DOC-01"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "DOC-01": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-35",
+      "Original Finding IDs": [
+        "DOC-02"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "DOC-02": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    },
+    {
+      "Remediation ID": "REM-36",
+      "Original Finding IDs": [
+        "DOC-03"
+      ],
+      "Priority": "Historical priority unrecovered",
+      "Historical Disposition": {
+        "DOC-03": "CONFIRMED"
+      },
+      "Current Evidence Status": "RECONSTRUCTED; semantic reconciliation incomplete",
+      "Root Cause": "NOT VERIFIED: original finding definition required",
+      "Affected Source Paths": [],
+      "Protected Files / Boundaries": "Ignored baseline; no production or Git mutation",
+      "Security and Business Impact": "NOT VERIFIED: original finding definition required",
+      "Proposed Technical Correction": "NOT VERIFIED: original finding definition required",
+      "Dependencies": [],
+      "External Prerequisites": "Original Phase A definitions and individual priorities",
+      "Rollback / Recovery Strategy": "Reviewed local diffs only; no database rollback guarantee",
+      "Positive Acceptance Tests": "NOT VERIFIED: original finding definition required",
+      "Negative / Abuse / Security Tests": "NOT VERIFIED: original finding definition required",
+      "Regression / Operational Tests": "NOT VERIFIED: original finding definition required",
+      "Closure Evidence": "Historical finding closure NOT VERIFIED: original definition unavailable. Separately evidenced local Stage 1/3/4/5 engineering checks: see localEngineeringClosures and FINAL_VERIFICATION_REPORT.md; no historical ID closure inferred.",
+      "Human Approval / Gate Requirements": "Local source/testing/documentation approved. Production: AWAITING OWNER / EXTERNAL; G1?G10 remain ungranted."
+    }
+  ],
+  "localEngineeringClosures": [
+    {
+      "stage": "1",
+      "localStatus": "PASS: recorded focused and regression checks; session/rate-limit tests also rerun in S5 regression",
+      "evidence": "docs/remediation/STAGE_1_VERIFICATION.md",
+      "productionStatus": "AWAITING OWNER / EXTERNAL: shared/distributed sessions and rate limiting"
+    },
+    {
+      "stage": "3",
+      "localStatus": "PASS: recorded schema/unit/type/lint gates; financial unit regression rerun in S5",
+      "evidence": "docs/remediation/STAGE_3_VERIFICATION.md",
+      "productionStatus": "AWAITING OWNER / EXTERNAL: real PostgreSQL transaction/concurrency, migration and provider contract"
+    },
+    {
+      "stage": "4",
+      "localStatus": "PASS: required six checks recorded, frontend/legal regression rerun in S5",
+      "evidence": "docs/remediation/STAGE_4_VERIFICATION.md",
+      "productionStatus": "AWAITING OWNER / EXTERNAL: verified legal contacts, legal review and browser QA"
+    },
+    {
+      "stage": "5",
+      "localStatus": "PASS: seven requested Gate S5 commands, secret-pattern gate and built-server health smoke",
+      "evidence": "docs/verification/s5-verified-results.json; docs/verification/s5-runtime-results.json",
+      "productionStatus": "AWAITING OWNER / EXTERNAL: Docker daemon/image execution, CI execution, dependency advisory resolution, production DB/domain/provider credentials"
+    }
+  ]
+}

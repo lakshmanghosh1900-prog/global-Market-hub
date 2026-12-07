@@ -1,0 +1,2 @@
+.env.example: credential-assignment
+Secret-pattern gate: 151 tracked files inspected; 1 findings

@@ -1,9 +1,12 @@
+import { rateLimit } from "@/lib/rate-limit";
 import { NextResponse } from "next/server";
 import { answerChat } from "@/lib/chat-knowledge";
 
 const clean = (message: string) => message.replace(/[<>]/g, "").trim().slice(0, 500);
 
 export async function POST(request: Request) {
+  const limited = rateLimit(request);
+  if (limited) return limited;
   let body: { message?: unknown };
   try {
     body = (await request.json()) as { message?: unknown };

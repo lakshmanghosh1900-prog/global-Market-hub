@@ -1,0 +1,40 @@
+{
+  "directory": "C:\\Users\\User\\AppData\\Local\\Temp\\gmh-local-audit-1klhm514",
+  "results": [
+    {
+      "command": "npm.cmd run prisma:generate",
+      "exitCode": 0,
+      "log": "stage-4-rerun-1.txt"
+    },
+    {
+      "command": "node --import tsx --test tests/frontend-legal-safety.test.ts",
+      "exitCode": 0,
+      "log": "stage-4-rerun-2.txt"
+    },
+    {
+      "command": "npm.cmd run typecheck",
+      "exitCode": 0,
+      "log": "stage-4-rerun-3.txt"
+    },
+    {
+      "command": "npm.cmd run lint",
+      "exitCode": 0,
+      "log": "stage-4-rerun-4.txt"
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0,
+      "log": "stage-4-rerun-5.txt"
+    },
+    {
+      "command": "npm.cmd run build",
+      "exitCode": 0,
+      "log": "stage-4-rerun-6.txt"
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0,
+      "log": "stage-4-rerun-7.txt"
+    }
+  ]
+}

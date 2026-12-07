@@ -25,7 +25,7 @@ const supportedBrackets = new Set(["under-49", "under-99", "under-199", "under-4
 const canUseDevelopmentFixtures = () => process.env.NODE_ENV !== "production";
 
 async function hasActiveCatalogProducts() {
-  return (await prisma.product.count({ where: { isDelisted: false } })) > 0;
+  return (await prisma.product.count({ where: { isDelisted: false, ...(process.env.NODE_ENV === "production" ? { isFixture: false } : {}) } })) > 0;
 }
 
 const toListingProduct = (product: {
@@ -123,7 +123,7 @@ export async function getProductsForBracket(bracket: string) {
     const products = await prisma.product.findMany({
       where: {
         ...(priceLimit !== null ? { price: { lte: priceLimit } } : { category: bracket }),
-        isDelisted: false,
+        isDelisted: false, ...(process.env.NODE_ENV === "production" ? { isFixture: false } : {}),
       },
       orderBy: [{ price: "asc" }, { lastSync: "desc" }],
     });
@@ -134,7 +134,7 @@ export async function getProductsForBracket(bracket: string) {
     }
     return products.map(toListingProduct);
   } catch (error) {
-    console.warn("Catalog database unavailable; showing local fixture products.", error);
+    console.warn("Catalog database unavailable.", error);
   }
   return canUseDevelopmentFixtures()
     ? mockFlipkartProducts.filter((product) => product.category === bracket || (supportedBrackets.has(bracket) && product.price <= Number(bracket.replace("under-", ""))))
@@ -144,24 +144,24 @@ export async function getProductsForBracket(bracket: string) {
 export async function getProductBySlug(slug: string) {
   const mock = mockFlipkartProducts.find((product) => product.slug === slug);
   try {
-    const product = await prisma.product.findFirst({ where: { slug, isDelisted: false } });
+    const product = await prisma.product.findFirst({ where: { slug, isDelisted: false, ...(process.env.NODE_ENV === "production" ? { isFixture: false } : {}) } });
     if (product) return toListingProduct(product);
     if (!canUseDevelopmentFixtures() || await hasActiveCatalogProducts()) return null;
     return mock ?? null;
   } catch (error) {
-    console.warn("Product lookup unavailable; using local fixture when available.", error);
+    console.warn("Product lookup unavailable.", error);
     return canUseDevelopmentFixtures() ? mock ?? null : null;
   }
 }
 
 export async function getProductOffers(product: ListingProduct) {
-  if (product.isFixture) return [product];
+  if (product.isFixture) return canUseDevelopmentFixtures() ? [product] : [];
   try {
     const equivalentWhere = product.gtin
       ? { gtin: product.gtin }
       : { title: product.title, ...(product.brand ? { brand: product.brand } : {}) };
     const matches = await prisma.product.findMany({
-      where: { ...equivalentWhere, isDelisted: false },
+      where: { ...equivalentWhere, isDelisted: false, ...(process.env.NODE_ENV === "production" ? { isFixture: false } : {}) },
       orderBy: [{ price: "asc" }, { lastSync: "desc" }],
     });
     const offers = matches.map(toListingProduct);
@@ -198,7 +198,7 @@ export async function searchProductsWithMeta(query: string, options: SearchOptio
 
     const products = await prisma.product.findMany({
       where: {
-        isDelisted: false,
+        isDelisted: false, ...(process.env.NODE_ENV === "production" ? { isFixture: false } : {}),
         ...(ids ? { id: { in: ids } } : {}),
         ...(priceLimit !== undefined ? { price: { lte: priceLimit } } : {}),
         ...(searchOptions.category ? { category: searchOptions.category } : {}),
@@ -220,7 +220,7 @@ export async function searchProductsWithMeta(query: string, options: SearchOptio
     });
     const total = await prisma.product.count({
       where: {
-        isDelisted: false,
+        isDelisted: false, ...(process.env.NODE_ENV === "production" ? { isFixture: false } : {}),
         ...(ids ? { id: { in: ids } } : {}),
         ...(priceLimit !== undefined ? { price: { lte: priceLimit } } : {}),
         ...(searchOptions.category ? { category: searchOptions.category } : {}),
@@ -244,7 +244,7 @@ export async function searchProductsWithMeta(query: string, options: SearchOptio
     }
     return { products: products.map(toListingProduct), total, page, pageSize, totalPages: Math.max(1, Math.ceil(total / pageSize)) };
   } catch (error) {
-    console.warn("Product search unavailable; using local fixture products.", error);
+    console.warn("Product search unavailable.", error);
   }
   const localProducts = canUseDevelopmentFixtures() ? fallbackProducts : [];
   const localTotal = canUseDevelopmentFixtures() ? totalFallback : 0;

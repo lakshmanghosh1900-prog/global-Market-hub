@@ -1,58 +1,42 @@
 name: PR quality gate
-
 on:
   pull_request:
   push:
-    branches:
-      - main
-      - fix/global-market-hub-final-completion
-
+    branches: [main]
+  workflow_dispatch:
 permissions:
   contents: read
-
-concurrency:
-  group: pr-quality-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
-
 jobs:
   quality:
-    name: Node and Prisma quality
-    runs-on: ubuntu-latest
+    runs-on: windows-latest
     env:
-      # Schema validation needs a syntactically valid URL only. No database
-      # service or live provider credentials are used by this job.
-      DATABASE_URL: postgresql://ci:ci@127.0.0.1:5432/global_market_hub
-
+      DATABASE_URL: postgresql://ci:ci@127.0.0.1:1/isolated_ci
+      NEXT_TELEMETRY_DISABLED: "1"
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
           cache: npm
-
-      - name: Install locked dependencies
-        run: npm ci --ignore-scripts
-
-      - name: Generate Prisma Client
-        run: npm run prisma:generate
-
-      - name: Validate Prisma schema
-        run: npm exec -- prisma validate
-
-      - name: Audit production dependencies
-        run: npm audit --omit=dev --audit-level=high
-
-      - name: Typecheck
-        run: npm run typecheck
-
-      - name: Lint
-        run: npm run lint
-
-      - name: Run tests
-        run: npm test
-
-      - name: Build production bundle
-        run: npm run build
+      - name: Secret pattern gate
+        run: node scripts/check-secrets.mjs
+      - run: npm.cmd ci --ignore-scripts
+      - run: npm.cmd run prisma:generate
+      - run: npx.cmd prisma validate
+      - run: npm.cmd run typecheck
+      - run: npm.cmd run lint
+      - run: npm.cmd test
+      - run: npm.cmd run build
+      - name: Audit production dependencies and preserve exit code
+        shell: pwsh
+        run: |
+          npm.cmd audit --omit=dev --json > production-audit.json
+          $auditExit = $LASTEXITCODE
+          Write-Output "AUDIT_EXIT_CODE=$auditExit"
+          exit $auditExit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: production-audit
+          path: production-audit.json
+          if-no-files-found: ignore

@@ -1,5 +1,6 @@
 "use client";
 
+import { chatStorageAllowed, CONSENT_EVENT } from "@/lib/storage-consent";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { SafeImage } from "@/components/safe-image";
@@ -24,6 +25,7 @@ const formatPrice = new Intl.NumberFormat("en-IN", { style: "currency", currency
 
 export function ChatWidget() {
   const enabled = process.env.NEXT_PUBLIC_CHATBOT_ENABLED !== "false";
+  const [persistHistory, setPersistHistory] = useState(false);
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
@@ -31,17 +33,23 @@ export function ChatWidget() {
   const [messages, setMessages] = useState<Message[]>([{ role: "assistant", text: "Hi! Ask about products, categories, price ranges, merchant links, saved products or how checkout works." }]);
 
   useEffect(() => {
+    const updateConsent = () => setPersistHistory(chatStorageAllowed());
+    updateConsent();
+    window.addEventListener(CONSENT_EVENT, updateConsent);
     try {
+      if (!chatStorageAllowed()) return () => window.removeEventListener(CONSENT_EVENT, updateConsent);
       const history = JSON.parse(localStorage.getItem(CHAT_KEY) ?? "null") as Message[] | null;
       if (history?.length) setMessages(history);
     } catch {
-      localStorage.removeItem(CHAT_KEY);
+      try { localStorage.removeItem(CHAT_KEY); } catch { /* Storage unavailable. */ }
     }
+    return () => window.removeEventListener(CONSENT_EVENT, updateConsent);
   }, []);
 
   useEffect(() => {
-    localStorage.setItem(CHAT_KEY, JSON.stringify(messages.slice(-20)));
-  }, [messages]);
+    if (!persistHistory || !chatStorageAllowed()) return;
+    try { localStorage.setItem(CHAT_KEY, JSON.stringify(messages.slice(-20))); } catch { /* Continue without persistence. */ }
+  }, [messages, persistHistory]);
 
   if (!enabled) return null;
 

@@ -229,7 +229,7 @@ export async function fetchAllCuelinksOffers(options: Omit<Parameters<typeof fet
   return offers;
 }
 
-export async function convertCuelinksLink(input: { url: string; channelId?: number; shorten?: boolean; referralUrl?: string }, fetcher: typeof fetch = fetch): Promise<CuelinksLinkConversion> {
+export async function convertCuelinksLink(input: { url: string; channelId?: number; shorten?: boolean; subid?: string; referralUrl?: string }, fetcher: typeof fetch = fetch): Promise<CuelinksLinkConversion> {
   let original: URL;
   try {
     original = new URL(input.url);
@@ -239,7 +239,7 @@ export async function convertCuelinksLink(input: { url: string; channelId?: numb
   }
   const body = await fetchJson<{ data?: unknown }>(cuelinksLinkConvertPath(), {
     method: "POST",
-    body: JSON.stringify({ url: original.toString(), ...(input.channelId ? { channel_id: input.channelId } : {}), ...(input.shorten !== undefined ? { shorten: input.shorten } : {}), ...(input.referralUrl ? { referral_url: input.referralUrl } : {}) }),
+    body: JSON.stringify({ url: original.toString(), ...(input.subid ? { subid: input.subid } : {}), ...(input.channelId ? { channel_id: input.channelId } : {}), ...(input.shorten !== undefined ? { shorten: input.shorten } : {}), ...(input.referralUrl ? { referral_url: input.referralUrl } : {}) }),
   }, fetcher);
   if (typeof body.data !== "object" || body.data === null) throw new CuelinksApiError(200, "Cuelinks conversion response is invalid", "CUELINKS_RESPONSE_INVALID");
   const result = body.data as Partial<CuelinksLinkConversion>;
@@ -256,4 +256,10 @@ export async function fetchCuelinksDeals(fetcher: typeof fetch = fetch): Promise
 
 export function cuelinksStatus(): CuelinksApiStatus {
   return { configured: hasCuelinksCredentials(), baseUrl: cuelinksApiBase(), authScheme: "Token" };
+}
+
+export async function fetchCuelinksTransactions(updatedSince: string, page = 1, fetcher: typeof fetch = fetch) {
+  const body = validateMeta(await fetchJson<unknown>(`/transactions${pageQuery({ updated_since: updatedSince, page, per_page: 100 })}`, {}, fetcher));
+  if (!Array.isArray(body.data)) throw new Error("Invalid transactions response");
+  return { transactions: body.data as unknown[], meta: body.meta ?? {} };
 }

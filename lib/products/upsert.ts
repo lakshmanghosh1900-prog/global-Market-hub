@@ -59,7 +59,7 @@ export const shouldDelistMissingRuns = (missingRuns: number) => missingRuns >= D
  */
 export async function sharedUpsert(
   products: SyncProduct[],
-  { source }: { source: string },
+  { source, completeSnapshot = false }: { source: string; completeSnapshot?: boolean },
 ) {
   if (products.length === 0) {
     throw new Error("Refusing to apply an empty catalog sync");
@@ -128,6 +128,9 @@ export async function sharedUpsert(
       await prisma.product.create({ data });
     }
   }
+
+  // Missing records are evidence only when the caller proves a complete snapshot.
+  if (!completeSnapshot) return { upserted: products.length, missingChecked: 0 };
 
   const existingProducts = await prisma.product.findMany({
     where: { merchant: products[0]?.merchant ?? "Flipkart", source },

@@ -1,0 +1,35 @@
+{
+  "directory": "C:\\Users\\User\\AppData\\Local\\Temp\\gmh-local-audit-1klhm514",
+  "results": [
+    {
+      "command": "node --import tsx --test tests/frontend-legal-safety.test.ts",
+      "exitCode": 1,
+      "log": "stage-4-1.txt"
+    },
+    {
+      "command": "npm.cmd run typecheck",
+      "exitCode": 2,
+      "log": "stage-4-2.txt"
+    },
+    {
+      "command": "npm.cmd run lint",
+      "exitCode": 0,
+      "log": "stage-4-3.txt"
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 1,
+      "log": "stage-4-4.txt"
+    },
+    {
+      "command": "npm.cmd run build",
+      "exitCode": 1,
+      "log": "stage-4-5.txt"
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0,
+      "log": "stage-4-6.txt"
+    }
+  ]
+}
