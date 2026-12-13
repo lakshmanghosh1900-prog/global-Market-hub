@@ -10,5 +10,5 @@ export function SafeImage({ fallbackLabel = "Image unavailable", fallbackClassNa
   if (!props.src || failed) {
     return <span className={`safe-image-fallback ${fallbackClassName}`.trim()} role="img" aria-label={fallbackLabel}>{fallbackLabel}</span>;
   }
-  return <Image {...props} alt={props.alt ?? ""} onError={(event) => { setFailed(true); onError?.(event); }} />;
+  return <Image unoptimized {...props} alt={props.alt ?? ""} onError={(event) => { setFailed(true); onError?.(event); }} />;
 }
