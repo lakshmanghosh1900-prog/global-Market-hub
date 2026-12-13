@@ -2,10 +2,9 @@ import { getCountry } from "@/lib/countries";
 import { canQueryIndiaInventory } from "@/lib/currency";
 import { getCommerceIdentity, setGuestCookie } from "@/lib/commerce-auth";
 import { clickData } from "@/lib/attribution";
-import { convertCuelinksLink } from "@/lib/connectors/cuelinks";
+import { convertCuelinksLink, isCuelinksDateWindowOpen, isCuelinksTrackingUrl } from "@/lib/connectors/cuelinks";
 import { rateLimit } from "@/lib/rate-limit";
 import { NextResponse } from "next/server";
-import { isCuelinksDateWindowOpen, isCuelinksTrackingUrl } from "@/lib/connectors/cuelinks";
 import { prisma } from "@/lib/db";
 
 export async function GET(request: Request) {
@@ -24,13 +23,27 @@ export async function GET(request: Request) {
     }
     const identity = await getCommerceIdentity();
     const data = clickData({ sessionId: identity.sessionId, merchant: offer.campaignName, targetHost: new URL(offer.trackingUrl).hostname, campaignId: String(offer.campaignId) });
-    const converted = await convertCuelinksLink({ url: offer.trackingUrl, subid: data.subId });
-    if (!converted.affiliated || !isCuelinksTrackingUrl(converted.tracking_url)) return NextResponse.json({ error: "Attribution unavailable" }, { status: 503 });
+
+    let destinationUrl = offer.trackingUrl;
+    try {
+      const converted = await convertCuelinksLink({ url: offer.trackingUrl, subid: data.subId });
+      if (converted.affiliated && isCuelinksTrackingUrl(converted.tracking_url)) {
+        destinationUrl = converted.tracking_url;
+      }
+    } catch {
+      const fallback = new URL(offer.trackingUrl);
+      if (!fallback.searchParams.has("subid")) {
+        fallback.searchParams.set("subid", data.subId);
+      }
+      destinationUrl = fallback.toString();
+    }
+
     await prisma.clickEvent.create({ data });
-    const response = NextResponse.redirect(converted.tracking_url, 307);
+    const response = NextResponse.redirect(destinationUrl, 307);
     if (identity.needsCookie) setGuestCookie(response, identity.sessionId);
     return response;
-  } catch {
-    return NextResponse.json({ error: "Deal links are temporarily unavailable" }, { status: 503 });
+  } catch (error) {
+    const detail = error instanceof Error ? error.message.slice(0, 180) : "Unknown";
+    return NextResponse.json({ error: "Deal links are temporarily unavailable", detail }, { status: 503 });
   }
 }
