@@ -75,11 +75,10 @@ export async function GET(request: Request) {
       for (const offer of persistableOffers.filter((candidate) => isCuelinksOfferEligible(candidate))) {
         await tx.cuelinksOffer.update({ where: { externalId: offer.id }, data: { isActive: true } });
       }
-    });
-    const eligibleOffers = persistableOffers.filter((offer) => isCuelinksOfferEligible(offer));
+    }, { maxWait: 10000, timeout: 30000 });`r`n    const eligibleOffers = persistableOffers.filter((offer) => isCuelinksOfferEligible(offer));
     return NextResponse.json({ success: true, status: "DEALS_ONLY_READY", mode: "deals-only", campaigns: campaigns.length, fetched: offers.length, synced: eligibleOffers.length, rejected: offers.length - persistableOffers.length, deactivated: offers.length - eligibleOffers.length });
   } catch (error) {
     const status = error instanceof CuelinksApiError ? error.code ?? "CUELINKS_UPSTREAM_ERROR" : "DATABASE_OR_SYNC_ERROR";
-    return NextResponse.json({ success: false, status, mode: "deals-only", warning: "Existing validated offers were preserved" }, { status: 502 });
+    const detail = error instanceof Error ? error.message.slice(0, 180) : "Unknown"; return NextResponse.json({ success: false, status, detail, mode: "deals-only", warning: "Existing validated offers were preserved" }, { status: 502 });
   }
 }
