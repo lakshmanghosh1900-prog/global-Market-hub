@@ -1,3 +1,4 @@
+import { rateLimit } from "@/lib/rate-limit";
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
@@ -7,6 +8,10 @@ const defaultCountry = (process.env.NEXT_PUBLIC_COUNTRY_DEFAULT ?? "in").toLower
 
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
+  if (pathname.startsWith("/api/cron/") || pathname.startsWith("/admin/") || pathname.startsWith("/api/webhooks/")) {
+    const limited = rateLimit(request);
+    if (limited) return limited;
+  }
   if (
     pathname.startsWith("/api") ||
     pathname.startsWith("/_next") ||

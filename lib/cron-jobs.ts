@@ -3,7 +3,7 @@ import { hasFlipkartCredentials } from "@/lib/config";
 import { prisma } from "@/lib/db";
 
 export async function runIngest() {
-  if (!hasFlipkartCredentials()) return { mode: "mock", upserted: 0, missingChecked: 0 };
+  if (!hasFlipkartCredentials()) return { mode: "disabled", upserted: 0, missingChecked: 0 };
 
   const startedAt = new Date();
   let runId: string | null = null;
@@ -20,7 +20,8 @@ export async function runIngest() {
     });
     runId = run.id;
   } catch (error) {
-    console.warn("Ingest status persistence is unavailable; continuing with the catalog sync.", error);
+    console.warn(JSON.stringify({ event: "ingest_status_unavailable", service: "global-market-hub" }));
+    throw new Error("Ingest status unavailable; sync not started");
   }
 
   try {
@@ -46,9 +47,9 @@ export async function runIngest() {
     if (runId) {
       await prisma.ingestRun.update({
         where: { id: runId },
-        data: { status: "failed", finishedAt: new Date(), error: error instanceof Error ? error.message : "Unknown ingest error" },
+        data: { status: "failed", finishedAt: new Date(), error: "Ingest failed; inspect redacted operational summary" },
       }).catch(() => undefined);
     }
-    throw error;
+    throw new Error("Catalog ingestion failed");
   }
 }

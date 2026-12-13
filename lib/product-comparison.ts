@@ -5,7 +5,7 @@ import { offerIsFresh } from "@/lib/offer-availability";
 
 export async function compareProducts(ids: string[], db: PrismaClient = prisma) {
  if (!ids.length || ids.length > 10 || ids.some(id => !/^[A-Za-z0-9_-]{1,128}$/.test(id))) throw new Error("Invalid comparison identifiers");
- const products = await db.product.findMany({where: {id: {in: [...new Set(ids)]}, isFixture: false}, select: {
+ const products = await db.product.findMany({where: {id: {in: Array.from(new Set(ids))}, isFixture: false}, select: {
   id:true, title:true, merchant:true, price:true, mrp:true, inStock:true, isDelisted:true, affiliateUrl:true, lastSync:true,
   priceHistory: {orderBy: [{recordedAt:"desc"},{id:"desc"}], take:30, select:{price:true,mrp:true,currency:true,inStock:true,recordedAt:true}}
  }});

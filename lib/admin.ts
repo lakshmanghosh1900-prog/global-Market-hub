@@ -50,7 +50,7 @@ export function isAdminRequest(request: Request, providedSecret?: string) {
   try { token = decodeURIComponent(request.headers.get("cookie")?.match(/(?:^|;\s*)gmh_admin_session=([^;]+)/)?.[1] ?? ""); }
   catch { return false; }
   return matchesSecret(providedSecret) || matchesSecret(request.headers.get("x-admin-secret")) ||
-    matchesSecret(request.headers.get("authorization")?.replace(/^Bearer\s+/i, "")) || validAdminSession(token);
+    matchesSecret(/^Bearer ([^\s]+)$/i.exec(request.headers.get("authorization") ?? "")?.[1]) || validAdminSession(token);
 }
 export function adminCookieHeader() {
   if (!isAdminSecretConfigured()) return "";
